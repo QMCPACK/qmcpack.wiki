@@ -25,8 +25,22 @@
 
 ## Setup
 
-__Create a private copy of the QMCPACK repository on Github.__ This is probably
-only done once when a new developer starts working on the project.
+### Fork a repository on Github for development and integration back to main codebase
+
+TODO
+
+### Clone a repository from Github to a local development machine.
+
+This downloads the repository somewhere that actual changes can take place. If changes will be made and submitted back to the main code base, this should always be done from a user's forked repository and never from the QMCPACK public repository because PRs should be submitted from the developer's own user account.
+
+`$ git clone https://[<github id>]@github.com/qmcpack/qmcpack.git`
+
+### Setting up and verifying the `origin` and `upstream` repositories.
+
+TODO
+
+### Create a private copy of the QMCPACK repository on Github. 
+TODO: explanation of when/why to use this
 
 1. Under the QMCPACK/ namespace on Github, click the new repository button.
 2. Pick a name (e.g. "newrepo"), and mark it as Public (this will change in 
@@ -34,27 +48,23 @@ only done once when a new developer starts working on the project.
    other files.
 3. On your local machine, clone the repository old repo (e.g. "oldrepo") to be
    forked and cd into its top directory.
-   `$ git clone https://github.com/qmcpack/oldrepo.git`
-   `$ cd oldrepo`
+
+        $ git clone https://github.com/qmcpack/oldrepo.git
+        $ cd oldrepo
+
 4. "Mirror push" the old repo to the new repo that will become private
-   `$ git push --mirror https://[githubid]@github.com/qmcpack/newrepo.git`
+
+        $ git push --mirror https://[githubid]@github.com/qmcpack/newrepo.git
+
 5. Now you can delete the clone of the old repo on the local machine
-   `$ cd ..`
-   `$ rm -rf oldrepo`
+
+        $ cd ..
+        $ rm -rf oldrepo
+
 6. On the github website, go into the newrepo settings, and make it private
 7. Clone a working copy of the now private newrepo
-   `$ git clone https://[githubid]@github.com/qmcpack/newrepo.git`
 
-__Clone a repository from Github to a local development machine.__ This
-downloads the repository somewhere that actual changes can take place. If
-changes will be made and submitted back to the main code base, this
-should always be done from a user's forked repository and never from the
-QMCPACK public repository because PRs should be submitted from the developer's
-own user account.
-
-`$ git clone https://[<github id>]@github.com/qmcpack/qmcpack.git`
-
-__Setting up and verifying the `origin` and `upstream` repositories.__
+        $ git clone https://[githubid]@github.com/qmcpack/newrepo.git
 
 ## Some common combined tasks
 
