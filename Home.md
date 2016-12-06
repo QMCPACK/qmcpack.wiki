@@ -93,11 +93,17 @@ TODO: see https://github.com/nvie/gitflow
 
 # Helpful configuration for developers
 
+- `.gitconfig` settings
+    - name and email address for commits
+    - helpful aliases
+- skip typing github username
+- skip typing github password
+
 # Developers handling pull request code reviews
 
 # Maintainers handling pull request submissions and merging
 
-(outline)
+__outline__
 - PR comes in for 'develop'
 - CI and github checks
     - if CI fails or not a clean merge, maintainer asks submitter to fix
