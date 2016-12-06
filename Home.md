@@ -63,29 +63,26 @@ base.__
 
 1. First, bob makes sure that his local repo's `develop` branch is up-to-date:
    (see https://help.github.com/articles/syncing-a-fork/)
- 
-`$ git checkout develop`
 
-`$ git pull upstream/develop`
+        $ git checkout develop
+        $ git pull upstream/develop
 
 2. Next, bob creates a new branch from `local:bob:develop` for his new feature
    development.
 
-`$ git branch <newfeature>`
+        $ git branch <newfeature>
 
-3. (Optional) Bob invites other developers to collaborate on this feature with
-   him:
-    1. Bob makes his branch available on Github
-    `git push origin <newfeature>`
+3. Bob makes his branch available on Github for collaborating on the feature, and also for submitting the pull request
 
-3. Development ensues (edit files, commit changes, repeat until finished)
+        $ git push origin <newfeature>
 
-4. Once bob wants to submit the code back to the main project, he opens a pull
-   request:
+4. (Optional) Bob invites other developers to collaborate on this feature with him. Alice can start collaborating with Bob by pulling his new branch:
 
-FIXME:
+        $ FIXME
 
-5. 
+5. Development ensues (edit files, commit changes, repeat until finished)
+6. Once bob wants to submit the code back to the main project, he opens a pull
+   request: 
 
 ## Using the 'git flow' git extensions
 
