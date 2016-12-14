@@ -1,4 +1,5 @@
-# conventions
+
+# Conventions used in this documentation
 
 - To describe the location of branches, we use the abbreviation `machine:gituser:repo:branchname`. Obviously, this is not git command syntax. Here are some examples:
     - `local:alice:qmcpack:newfeature` (alice's "newfeature" branch in a "qmcpack"  respository that is local to the repo cloned on her laptop/desktop, titan account home area, etc.)
@@ -8,9 +9,13 @@
     - `$ git checkout [<branch>]`
 - PR, PRs = "pull request," "pull requests"
 
-# Daily development workflow examples
+# Project Development Policies
 
-## Develop a new feature and integrate it back into the main public repository
+   - release process
+   - old wiki move - what to include?
+   - issue processes - how to assign and close? e.g. issue fixer should not close, to force a doublecheck
+
+# Develop a new feature and integrate it back into the main public repository
 
 1. [Fork A Repo](https://help.github.com/articles/fork-a-repo/) __(If you already have a fork, skip to Step 2.)__
 
@@ -52,16 +57,24 @@
         $ git checkout <feature_branch>
         $ git merge develop
 
-4. Make a branch available on Github for collaborating on the feature, and also for eventually submitting the pull request
+5. Make a branch available on Github for collaborating on the feature and for eventually submitting the pull request
 
         $ git push -u origin <feature_branch>
 
-4. Develop new feature, adding commits
+6. Develop new feature, adding commits
 
-5. [About pull requests](https://help.github.com/articles/about-pull-requests/)
-[Creating a pull request](https://help.github.com/articles/creating-a-pull-request/)
+7. When the new feature is ready, it is time to think about [Creating a pull request](https://help.github.com/articles/creating-a-pull-request/).  (Read more [About pull requests] (https://help.github.com/articles/about-pull-requests/) here.)
 
-### Create a private copy of the QMCPACK repository on Github. 
+    1. Sync `local:alice:qmcpack:<feature_branch>` with `github:alice:qmcpack:<feature_branch>`
+
+            $ git checkout <feature_branch>
+            $ git push
+
+    2. [Create a pull request](https://help.github.com/articles/creating-a-pull-request/) from `github:alice:qmcpack:<feature_branch>` to `github:QMCPACK:qmcpack:develop`.
+
+    To make suggested updates to the new feature code based on feedback from the testing or code reviews, just continue to make edits and commits in `local:alice:qmcpack:<feature_branch>`. When `$ git push` is used to update `github:alice:qmcpack:<feature_branch>`, the pull request will be automatically updated.
+
+# Create a private copy of the QMCPACK repository on Github. 
 TODO: explanation of when/why to use this
 
 1. Under the QMCPACK/ namespace on Github, click the new repository button.
@@ -88,11 +101,11 @@ TODO: explanation of when/why to use this
 
         $ git clone https://[githubid]@github.com/qmcpack/newrepo.git
 
-## Using the 'git flow' git extensions
+# Using the 'git flow' git extensions __TODO__
 
-TODO: see https://github.com/nvie/gitflow
+see <https://github.com/nvie/gitflow>
 
-# Helpful configuration for developers
+# Helpful configuration for developers __TODO__
 
 - `.gitconfig` settings
     - name and email address for commits
@@ -100,9 +113,11 @@ TODO: see https://github.com/nvie/gitflow
 - skip typing github username
 - skip typing github password
 
-# Developers handling pull request code reviews
+# Developers handling pull request code reviews __TODO__
 
-# Maintainers handling pull request submissions and merging
+- code review checklist
+
+# Maintainers handling pull request submissions and merging __TODO__
 [Merging a pull request](https://help.github.com/articles/merging-a-pull-request/)
 
 __outline__
