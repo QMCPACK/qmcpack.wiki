@@ -4,8 +4,7 @@
 - [[Create a private copy of the QMCPACK repository on Github|Private Repositories]]
 - [[Developers handling pull request code reviews|Code Reviews]]
 - [[Maintainers handling pull request submissions and merging|Handling Pull Requests]]
-- [[Helpful git/Github configuration for developers|git-Github Configuration]]
-- [[Using the 'git flow' git extensions |Gitflow Extensions]]
+- [[Extras]]
 
 ## Conventions used in this documentation
 
