@@ -1,5 +1,13 @@
+# Table of Contents
+- [[Project Development Policies]]
+- [[Develop a new feature and integrate it back into the main public repository|Develop New Feature]]
+- [[Create a private copy of the QMCPACK repository on Github|Private Repositories]]
+- [[Using the 'git flow' git extensions |Gitflow Extensions]]
+- [[Helpful git/Github configuration for developers|git-Github Configuration]]
+- [[Developers handling pull request code reviews|Code Reviews]]
+- [[Maintainers handling pull request submissions and merging|Handling Pull Requests]]
 
-# Conventions used in this documentation
+## Conventions used in this documentation
 
 - To describe the location of branches, we use the abbreviation `machine:gituser:repo:branchname`. Obviously, this is not git command syntax. Here are some examples:
     - `local:alice:qmcpack:newfeature` (alice's "newfeature" branch in a "qmcpack"  respository that is local to the repo cloned on her laptop/desktop, titan account home area, etc.)
@@ -8,47 +16,6 @@
 - Commands typed at the linux comman prompt will be in fixed-width font and start with '$'. Command representation follows the conventions of the git man pages: Optional arguments are enclosed in square brackets.  User-supplied information is enclosed in angle brackets. An example ("branch" is a user-supplied branch name argument that is optional):
     - `$ git checkout [<branch>]`
 - PR, PRs = "pull request," "pull requests"
-
-[[Project Development Policies]]
-
-[[Develop a new feature and integrate it back into the main public repository|Develop New Feature]]
-
-[[Create a private copy of the QMCPACK repository on Github|Private Repositories]]
-
-# Using the 'git flow' git extensions __TODO__
-
-see <https://github.com/nvie/gitflow>
-
-# Helpful configuration for developers __TODO__
-
-- `.gitconfig` settings
-    - name and email address for commits
-    - helpful aliases
-- skip typing github username
-- skip typing github password
-
-# Developers handling pull request code reviews __TODO__
-
-- code review checklist
-
-# Maintainers handling pull request submissions and merging __TODO__
-[Merging a pull request](https://help.github.com/articles/merging-a-pull-request/)
-
-__outline__
-- PR comes in for 'develop'
-- CI and github checks
-    - if CI fails or not a clean merge, maintainer asks submitter to fix
-- maintainer does sanity checks
-    - patch is logically sized (one main 'topic' for the patch, hopefully < 1k
-      lines)
-    - code formatting
-    - well commented/documented
-- Submitter addresses comments from maintainer(s)
-- If required, maintainer tags project developer(s) to review and comment
-- Submitter addresses comments from developer(s)
-- Once developers and maintainers give '+1', thumbsup, okay, whatever,
-  maintainer merges PR into 'develop'
-
 
 # Transition todo
 
