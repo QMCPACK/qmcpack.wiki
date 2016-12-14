@@ -3,6 +3,7 @@
 
 - Workflow model, branch explanations, submitting PRs, suggest reviewers, asking for comments before finished, etc.
 - Code review policies: code already passing CI, working hours, turn around time, etc.
+- Documentation policies
 
 # Code formatting
 (TODO)
