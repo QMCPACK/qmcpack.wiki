@@ -19,6 +19,8 @@
     2. create (clone) `local:alice:qmcpack:*` from the `github:qmcpack:qmcpack:*` repo just created in "1.i."
     3. configure "upstream" to point to the original `github:qmcpack:qmcpack:*`. This is needed for keeping the forked repo up-to-date with the original.
     
+    This first step only needs to be done once. The same fork can be used for all subsequent new feature development activities.
+
 2. Create a topic branch for the new feature
 
 3. Develop new feature, adding commits
