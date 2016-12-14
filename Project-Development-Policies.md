@@ -1,4 +1,4 @@
-# release process
+# Release process
 (TODO)
 
 # issue handling 
