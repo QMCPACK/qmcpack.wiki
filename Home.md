@@ -2,10 +2,10 @@
 - [[Project Development Policies]]
 - [[Develop a new feature and integrate it back into the main public repository|Develop New Feature]]
 - [[Create a private copy of the QMCPACK repository on Github|Private Repositories]]
-- [[Using the 'git flow' git extensions |Gitflow Extensions]]
-- [[Helpful git/Github configuration for developers|git-Github Configuration]]
 - [[Developers handling pull request code reviews|Code Reviews]]
 - [[Maintainers handling pull request submissions and merging|Handling Pull Requests]]
+- [[Helpful git/Github configuration for developers|git-Github Configuration]]
+- [[Using the 'git flow' git extensions |Gitflow Extensions]]
 
 ## Conventions used in this documentation
 
