@@ -1,4 +1,3 @@
-# Develop a New Feature
 
 1. [Fork A Repo](https://help.github.com/articles/fork-a-repo/) __(If you already have a fork, skip to Step 2.)__
 
