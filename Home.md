@@ -12,7 +12,7 @@
 - To describe the location of branches, we use the abbreviation `machine:gituser:repo:branchname`. Obviously, this is not git command syntax. Here are some examples:
     - `local:alice:qmcpack:newfeature` (alice's "newfeature" branch in a "qmcpack"  respository that is local to the repo cloned on her laptop/desktop, titan account home area, etc.)
     - `github:bob:qmcpack:issue27` (the bob user's "issue27" branch that resides in his "qmcpack" repo on github)
-    - `github:QMCPACK:qmcpack:*` (all branches in the "QMCPACK" organization's "qmcpack" repository on github)
+    - `github:QMCPACK:qmcpack:*` (the "QMCPACK" organization's "qmcpack" repository on github)
 - Commands typed at the linux comman prompt will be in fixed-width font and start with '$'. Command representation follows the conventions of the git man pages: Optional arguments are enclosed in square brackets.  User-supplied information is enclosed in angle brackets. An example ("branch" is a user-supplied branch name argument that is optional):
     - `$ git checkout [<branch>]`
 - PR, PRs = "pull request," "pull requests"
