@@ -9,7 +9,7 @@
     - `$ git checkout [<branch>]`
 - PR, PRs = "pull request," "pull requests"
 
-[Project Development Policies](Project Development Policies.md)
+[Project Development Policies](Project-Development-Policies.md)
 
 # Develop a new feature and integrate it back into the main public repository
 
