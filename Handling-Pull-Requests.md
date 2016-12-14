@@ -1,16 +1,15 @@
 [Merging a pull request](https://help.github.com/articles/merging-a-pull-request/)
 
-__outline__
-- PR comes in for 'develop'
-- CI and github checks
-    - if CI fails or not a clean merge, maintainer asks submitter to fix
-- maintainer does sanity checks
-    - patch is logically sized (one main 'topic' for the patch, hopefully < 1k
-      lines)
+Here is an outline of the process:
+
+1. PR comes in for 'develop'
+2. CI and github checks
+    - if clean merge or CI failures go unanswered, maintainer asks submitter to fix, and eventually rejects PR.
+3. maintainer does quick sanity checks
+    - patch is rasonably sized (smallest possible complete logical feature)
     - code formatting
     - well commented/documented
-- Submitter addresses comments from maintainer(s)
-- If required, maintainer tags project developer(s) to review and comment
-- Submitter addresses comments from developer(s)
-- Once developers and maintainers give '+1', thumbsup, okay, whatever,
-  maintainer merges PR into 'develop'
+4. Submitter addresses comments from maintainer(s)
+5. If required, maintainer tags project developer(s) to review and comment
+6. Submitter addresses comments from developer(s)
+7. Once developers and maintainers give '+1', thumbsup, okay, whatever, maintainer merges PR into 'develop'
