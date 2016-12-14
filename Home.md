@@ -25,9 +25,14 @@
 
 ## Setup
 
-### Fork a repository on Github for development and integration back to main codebase
+### Fork a repository on Github for development
 
-TODO
+[See the Github documentation about forking a repository.](https://help.github.com/articles/fork-a-repo/)
+This page describes how to fork a repository, and then how to keep that fork in sync with the original repository.
+
+### And integrate changes back into the QMCPACK repository
+
+[See the Github documentation about pull requests.](https://help.github.com/articles/about-pull-requests/)
 
 ### Clone a repository from Github to a local development machine.
 
