@@ -1,5 +1,5 @@
 # Table of Contents
-- [[Project Development Policies]]
+- [[QMCPACK Development Policies]]
 - [[Develop a new feature and integrate it back into the main public repository|Develop New Feature]]
 - [[Create a private copy of the QMCPACK repository on Github|Private Repositories]]
 - [[Developers handling pull request code reviews|Code Reviews]]
