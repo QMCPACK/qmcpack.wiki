@@ -29,6 +29,7 @@
           - http://stackoverflow.com/questions/22866609/can-clang-format-tell-me-if-formatting-changes-are-necessary
           - http://www.labri.fr/perso/fleury/posts/programming/using-clang-tidy-and-clang-format.html
           - https://llvm.org/svn/llvm-project/cfe/trunk/tools/clang-format/git-clang-format
+       - does the code contain the appropriate copyright information
    - update scripts for new CI infrastructure
    - remove svn specifics from testing infrastructure and code
    - partition tests into PR, nightly, weekly
