@@ -1,4 +1,3 @@
-[Merging a pull request](https://help.github.com/articles/merging-a-pull-request/)
 
 Here is an outline of the process:
 
@@ -12,4 +11,4 @@ Here is an outline of the process:
 4. Submitter addresses comments from maintainer(s)
 5. If required, maintainer tags project developer(s) to review and comment
 6. Submitter addresses comments from developer(s)
-7. Once developers and maintainers give '+1', thumbsup, okay, whatever, maintainer merges PR into 'develop'
+7. Once developers and maintainers give '+1', thumbsup, okay, whatever, maintainer contineus with [Merging a pull request](https://help.github.com/articles/merging-a-pull-request/) into `develop`.
