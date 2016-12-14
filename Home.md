@@ -20,12 +20,7 @@
 # Transition todo
 
 - Documentation — github wiki and/or qmcpack manual
-   - general developer workflows (graham)
-   - pull request handling for maintainers (graham)
-   - code review checklist (graham)
-   - release process
    - old wiki move - what to include?
-   - issue processes - how to assign and close? e.g. issue fixer should not close, to force a doublecheck
 - CI 
    - infrastructure availability status (graham)
    - how to automate code formatting check/enforcing (graham)
