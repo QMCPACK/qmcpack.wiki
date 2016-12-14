@@ -1,7 +1,18 @@
+## Quick Reference
+
+1. Fork the public repo, clone to local machine, configure "upstream" (done only once)
+2. Sync new development from upstream (if fork already exists)
+3. Create a topic branch
+4. Update branch if necessary
+5. Push topic branch to Github forked repo
+6. Develop feature, make commits
+7. Push development to fork, create pull request
+
+## Step by step with explanations
 
 1. [Fork A Repo](https://help.github.com/articles/fork-a-repo/) __(If you already have a fork, skip to Step 2.)__
 
-    This page describes how to 
+    The above page describes how to 
     1. create (fork) `github:alice:qmcpack:*` from the existing `github:QMCPACK:qmcpack:*` by clicking the "Fork" button in the top right corner on Github.
     2. create (clone) `local:alice:qmcpack:*` from the `github:alice:qmcpack:*` repo just created in "1.i."
     3. configure "upstream" to point to the original `github:QMCPACK:qmcpack:*`. This is needed for keeping the forked repo up-to-date with the original.
@@ -34,7 +45,7 @@
         $ git branch <feature_branch>
         $ git checkout <feature_branch>
  
-4. If some `<feature_branch>` has been around a while already, one can bring the new development into this working feature branch. Do this after performing Step 2 above. 
+4. If some `<feature_branch>` has been developed for a while already, one can bring the new development into this working feature branch. Do this after performing Step 2 above. 
             
         $ git checkout <feature_branch>
         $ git merge develop
