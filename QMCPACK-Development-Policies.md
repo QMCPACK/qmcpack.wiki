@@ -1,3 +1,11 @@
+# Policy Questions
+
+- Squash commits before pull request?
+- No merge commits in PR (i.e. rebase or squash)?
+- How many code reviews required / upper limit on patch length for single reviews?
+- What are the test coverage requirements for new patches?
+- What are the documentation requirements for new patches? E.g. Doxygen?
+
 # General QMCPACK Development
 (TODO)
 
@@ -12,10 +20,11 @@
     - Is there any incomplete code? If so, should it be removed or flagged with a suitable marker like ‘TODO’?
 
 # Code formatting
-(TODO)
+New code submitted in pull requests should be neat and have a uniform formatting. To help with this, one can use the [ClangFormat](http://clang.llvm.org/docs/ClangFormat.html) tool that comes with the LLVM Clang compiler. It can be used as a command-line file processor, or it can integrate with most editors.
 
-- no commented out code
-- variable/function/class names
+Here are some more general guidelines:
+- There should be no commented out code
+- Variable/function/class names should be self-documenting
 
 # Release process
 (TODO)
