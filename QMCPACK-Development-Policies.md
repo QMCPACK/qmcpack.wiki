@@ -24,7 +24,9 @@ New code submitted in pull requests should be neat and have a uniform formatting
 
         $ clang-format -style=file <source.cpp>
 
-Here are some more general guidelines:
+This will automatically use the `.clang-format` configuration file included with the QMCPACK source code.
+
+Some things aren't handled by ClangFormat. Here are some more general guidelines:
 - There should be no commented out code
 - Variable/function/class names should be self-documenting
 
