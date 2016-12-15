@@ -22,6 +22,8 @@
 # Code formatting
 New code submitted in pull requests should be neat and have a uniform formatting. To help with this, one can use the [ClangFormat](http://clang.llvm.org/docs/ClangFormat.html) tool that comes with the LLVM Clang compiler. It can be used as a command-line file processor, or it can integrate with most editors.
 
+        $ clang-format -style=file <source.cpp>
+
 Here are some more general guidelines:
 - There should be no commented out code
 - Variable/function/class names should be self-documenting
