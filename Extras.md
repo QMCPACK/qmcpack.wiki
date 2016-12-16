@@ -6,6 +6,10 @@ These are some git extensions that add shortcut aliases for working within the [
 
 (TODO) add working examples __with comparisons to vanilla git__ to avoid confusion
 
+## Using the Github 'hub' git extensions
+
+(TODO) see <https://hub.github.com> for more information.
+
 ## git / Github configuration
 
 (TODO)
