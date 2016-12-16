@@ -10,7 +10,7 @@
 (TODO)
 
 - Workflow model, branch explanations, submitting PRs, suggest reviewers, asking for comments before finished, etc.
-- Code review policies: See [[Code Reviews]] for more information.
+- Code Expectations: See [[Code Reviews]] for more information.
 - General Courtesies: squash typos/bugfixes out of intermediate commits
 - Code documentation policies
     - Do comments exist and describe the intent of the code?
