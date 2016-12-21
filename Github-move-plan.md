@@ -20,7 +20,7 @@
 * Add active CMS & ECP contributors to QMCPACK organization, others as external collaborators
 * Pick freeze date, email contributors
 * Give specific "what to type" for basic how to develop a feature from QMCPACK develop on wiki
-* Google groups announcement
+* Google groups announcement stating planned move
 
 
 # During move
