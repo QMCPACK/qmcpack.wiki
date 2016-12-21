@@ -47,5 +47,5 @@
 * Google groups announcement
 
 # Soon after move
-
+* Disable SVN mirror
 * CI via polling. Initially build checks for multiple configs/platforms.
