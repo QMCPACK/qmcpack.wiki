@@ -16,7 +16,7 @@
 * Verify AFQMC code builds (or is disabled, as appropriate) with complex, mixed precision, and GPU
 * Merge AFQMC to trunk after build verification fixed. Keep AFQMC disabled by default since not documented
 * Identify current email addresses of as many previous contributors as possible
-* Email all contributors – github ID needed. Or no connection made on specified date. Mention citation paper in same email.
+* Email all contributors – github email needed. Or no connection made on specified date. Mention citation paper in same email. https://app.assembla.com/spaces/ecp-qmcpack/wiki/Known_SVN_committers
 * Add active CMS & ECP contributors to QMCPACK organization, others as external collaborators
 * Pick freeze date, email contributors
 * Give specific "what to type" for basic how to develop a feature from QMCPACK develop on wiki
