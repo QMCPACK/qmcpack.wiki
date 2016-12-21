@@ -1,0 +1,51 @@
+# Format
+* A task
+* [PK] A task assigned to PK
+* [DONE, PK] A completed task
+
+
+# Decisions taken
+* gitsvn is import method
+* Tickets will be imported at same time as svn freeze
+* qmcdev Assembla set to read only at same time
+* Files will be added to tickets on a per request basis/by interested users
+
+# Prior to move
+* Create QMCRobot user on github, add to QMCPACK organization
+* Update ticket import script to set status of issues to closed/complete if completed in assembla
+* Verify AFQMC code builds (or is disabled, as appropriate) with complex, mixed precision, and GPU
+* Merge AFQMC to trunk after build verification fixed. Keep AFQMC disabled by default since not documented
+* Identify current email addresses of as many previous contributors as possible
+* Email all contributors – github ID needed. Or no connection made on specified date. Mention citation paper in same email.
+* Add active CMS & ECP contributors to QMCPACK organization, others as external collaborators
+* Pick freeze date, email contributors
+* Give specific "what to type" for basic how to develop a feature from QMCPACK develop on wiki
+* Google groups announcement
+
+
+# During move
+* Set assembla to read only
+* Rewrite/update author list for gitsvn import
+* Import svn trunk to github repo "QMCPACK", keep private
+* Import full svn to github, keep private, label as "backup". (Has tools etc. that should be brought to main as needed).
+* Setup master and develop branches, set as protected in github. MD, PK, ML as approvers.
+* Import tickets from assembla with QMCRobot user
+* When move complete, set main QMCPACK repo as public
+
+# Immediately after move
+* Test pull request workflow is working as expected
+* Update nightly/weekly scripts in tests/test_automation to use git repo
+* Verify nightly/weeklies are working and reporting to cdash
+* Update CMakeList to not use svn
+* Set initial version numbers in QMCPLUSPLUS_VERSION_MAJOR, _MINOR, _PATCH in CMakeList
+* Reassign tickets to github accounts
+* Update manual to refer to github
+* Update QMCPACK website (remove svn mirror references)
+* Make "how to" wiki public+move as to QMCPACK repo
+* Email contributors ("we think it is working, ask for help if needed")
+* Update manual section on contributions to refer to wiki pages for howtos, coding standards etc. 
+* Google groups announcement
+
+# Soon after move
+
+* CI via polling. Initially build checks for multiple configs/platforms.
