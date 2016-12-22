@@ -11,25 +11,25 @@
 * Files will be added to tickets on a per request basis/by interested users
 
 # Prior to move
-* Create QMCRobot user on github, add to QMCPACK organization
-* Update ticket import script to set status of issues to closed/complete if completed in assembla
-* Verify AFQMC code builds (or is disabled, as appropriate) with complex, mixed precision, and GPU
-* Merge AFQMC to trunk after build verification fixed. Keep AFQMC disabled by default since not documented
-* Identify current email addresses of as many previous contributors as possible
-* Email all contributors – github email needed. Or no connection made on specified date. Mention citation paper in same email. https://app.assembla.com/spaces/ecp-qmcpack/wiki/Known_SVN_committers
-* Add active CMS & ECP contributors to QMCPACK organization, others as external collaborators
-* Pick freeze date, email contributors
-* Give specific "what to type" for basic how to develop a feature from QMCPACK develop on wiki
-* Google groups announcement stating planned move
+* [MD] Create QMCRobot user on github, add to QMCPACK organization
+* [MD] Update ticket import script to set status of issues to closed/complete if completed in assembla
+* [MD] Verify AFQMC code builds (or is disabled, as appropriate) with complex, mixed precision, and GPU
+* [MD] Merge AFQMC to trunk after build verification fixed. Keep AFQMC disabled by default since not documented
+* [PK] Identify current email addresses of as many previous contributors as possible
+* [PK] Email all contributors – github email needed. Or no connection made on specified date. Mention citation paper in same email. https://app.assembla.com/spaces/ecp-qmcpack/wiki/Known_SVN_committers
+* [PK] Add active CMS & ECP contributors to QMCPACK organization, others as external collaborators
+* [PK] Pick freeze date, email contributors
+* [GL] Give specific "what to type" for basic how to develop a feature from QMCPACK develop on wiki
+* [PK] Google groups announcement stating planned move
 
 
 # During move
-* Set assembla to read only
-* Rewrite/update author list for gitsvn import
-* Import svn trunk to github repo "QMCPACK", keep private
-* Import full svn to github, keep private, label as "backup". (Has tools etc. that should be brought to main as needed).
+* [PK] Set assembla to read only
+* [MD] Rewrite/update author list for gitsvn import
+* [MD] Import svn trunk to github repo "QMCPACK", keep private
+* [MD] Import full svn to github, keep private, label as "backup". (Has tools etc. that should be brought to main as needed).
+* [MD] Import tickets from assembla with QMCRobot user
 * Setup master and develop branches, set as protected in github. MD, PK, ML as approvers.
-* Import tickets from assembla with QMCRobot user
 * When move complete, set main QMCPACK repo as public
 
 # Immediately after move
