@@ -15,8 +15,8 @@
 * [MD] Update ticket import script to set status of issues to closed/complete if completed in assembla
 * [MD] Verify AFQMC code builds (or is disabled, as appropriate) with complex, mixed precision, and GPU
 * [MD] Merge AFQMC to trunk after build verification fixed. Keep AFQMC disabled by default since not documented
-* [PK] Identify current email addresses of as many previous contributors as possible
-* [PK] Email all contributors – github email needed. Or no connection made on specified date. Mention citation paper in same email. https://app.assembla.com/spaces/ecp-qmcpack/wiki/Known_SVN_committers_for_GitHub_Transition
+* [DONE, PK] Identify current email addresses of as many previous contributors as possible
+* [DONE, PK] Email all contributors – github email needed. Or no connection made on specified date. Mention citation paper in same email. https://app.assembla.com/spaces/ecp-qmcpack/wiki/Known_SVN_committers_for_GitHub_Transition
 * [PK] Add active CMS & ECP contributors to QMCPACK organization, others as external collaborators
 * [PK] Pick freeze date, email contributors
 * [GL] Give/write specific "what to type" for basic "how to develop a feature" from QMCPACK develop on wiki
