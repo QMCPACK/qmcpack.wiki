@@ -11,7 +11,7 @@
 * Files will be added to tickets on a per request basis/by interested users
 
 # Prior to move
-* [MD] Create QMCRobot user on github, add to QMCPACK organization
+* [DONE, MD] Create QMCRobot user on github, add to QMCPACK organization
 * [MD] Update ticket import script to set status of issues to closed/complete if completed in assembla
 * [MD] Verify AFQMC code builds (or is disabled, as appropriate) with complex, mixed precision, and GPU
 * [MD] Merge AFQMC to trunk after build verification fixed. Keep AFQMC disabled by default since not documented
