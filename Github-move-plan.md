@@ -19,7 +19,8 @@
 * [PK] Email all contributors – github email needed. Or no connection made on specified date. Mention citation paper in same email. https://app.assembla.com/spaces/ecp-qmcpack/wiki/Known_SVN_committers_for_GitHub_Transition
 * [PK] Add active CMS & ECP contributors to QMCPACK organization, others as external collaborators
 * [PK] Pick freeze date, email contributors
-* [GL] Give specific "what to type" for basic how to develop a feature from QMCPACK develop on wiki
+* [GL] Give/write specific "what to type" for basic "how to develop a feature" from QMCPACK develop on wiki
+* [GL] Give/write specific "what to type" for basic "how to develop a feature" in private from QMCPACK develop on wiki
 * [PK] Google groups announcement stating planned move
 
 
