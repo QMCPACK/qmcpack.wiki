@@ -21,7 +21,7 @@
 * [PK] Pick freeze date, email contributors
 * [GL] Give/write specific "what to type" for basic "how to develop a feature" from QMCPACK develop on wiki
 * [GL] Give/write specific "what to type" for basic "how to develop a feature" in private from QMCPACK develop on wiki
-* [PK] Google groups announcement stating planned move
+* [DONE, PK] Google groups announcement stating planned move
 
 
 # During move
@@ -49,4 +49,4 @@
 
 # Soon after move
 * Disable SVN mirror
-* CI via polling. Initially build checks for multiple configs/platforms.
+* Continuous Integration (CI) via polling. Initially build checks for proposed pull requests on several configs/platforms.
