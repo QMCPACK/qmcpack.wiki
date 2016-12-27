@@ -119,7 +119,7 @@ Development can now take place in this local repository similarly to the process
 
         $ git push <remote_name> <featuer_branch>
 
-5. [Create a Pull Request](https://help.github.com/articles/creating-a-pull-request/)
+5. __([MGL] link to internal docs here about creating PRs)__ [Create a Pull Request](https://help.github.com/articles/creating-a-pull-request/)
 
 # Open questions
 
