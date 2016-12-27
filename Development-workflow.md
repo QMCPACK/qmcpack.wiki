@@ -5,6 +5,7 @@ Contents:
 - [Code reviews](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-reviews)
 - [Release process](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#release-process)
 - [Issue handling](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#issue-handling)
+- [List of open questions](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#open-questions)
 - [References](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#references)
 
 # Code formatting in QMCPACK
@@ -17,6 +18,15 @@ This will automatically use the `.clang-format` configuration file included with
 Some things aren't handled by ClangFormat. Here are some more general guidelines:
 - There should be no commented out code
 - Variable/function/class names should be self-documenting
+
+## Code documentation
+New code in pull requests should be thoroughly documented. Here is a checklist to consider:
+- Do comments exist and describe the intent of the code?
+- Are all functions commented?
+- Is any unusual behavior or edge-case handling described?
+- Is the use and function of third-party libraries documented?
+- Are data structures and units of measurement explained?
+- Is there any incomplete code? If so, should it be removed or flagged with a suitable marker like ‘TODO’?
 
 # Develop a new feature
 ## Quick Reference
@@ -113,6 +123,14 @@ These could be automated on the server side (more robust but more CI resources),
 # Release process
 
 # Issue handling
+
+# Open questions
+
+- Squash commits before pull request?
+- No merge commits in PR (i.e. rebase or squash)?
+- How many code reviews required / upper limit on patch length for single reviews?
+- What are the test coverage requirements for new patches?
+- What are the documentation requirements for new patches? E.g. Doxygen?
 
 # References
 This page takes content from Github help pages, existing QMCPACK documentation, and is heavily inspired by the Simpy development guide.
