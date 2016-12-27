@@ -100,6 +100,10 @@ This configuration will cause the left side prompt to show the current branch na
 
 ### Forking QMCPACK on Github
 
+Forking a repository will create a copy of it under your own GitHub user account where you will be able to publish your changes before submitting a pull request back to the original QMCPACK public code base.
+
+    [[images/fork_arrow.png]]
+
 ### Clone your QMCPACK fork
 
 
