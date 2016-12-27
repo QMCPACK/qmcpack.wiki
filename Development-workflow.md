@@ -1,8 +1,8 @@
 Contents:
 
-- [Code formatting in QMCPACK[()
-- [Develop a new feature]()
-- [Code reviews]()
+- [Code formatting in QMCPACK](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-formatting-in-qmcpack)
+- [Develop a new feature](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#develop-a-new-feature)
+- [Code reviews](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-reviews)
 - [References](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#references)
 
 # Code formatting in QMCPACK
