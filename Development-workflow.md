@@ -22,6 +22,7 @@ This will automatically use the `.clang-format` configuration file included with
 Some things aren't handled by ClangFormat. Here are some more general guidelines:
 - There should be no commented out code
 - Variable/function/class names should be self-documenting
+- squash typos/bugfixes out of intermediate commits
 
 ## Code documentation
 New code in pull requests should be thoroughly documented. Here is a checklist to consider:
