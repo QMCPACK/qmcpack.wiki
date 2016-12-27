@@ -1,8 +1,10 @@
 Contents:
 
 - [Code formatting in QMCPACK](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-formatting-in-qmcpack)
-- [Develop a new feature](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#develop-a-new-feature)
+    - [Code documentation](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-documentation)
+- [Workflow process](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#develop-a-new-feature)
 - [Code reviews](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-reviews)
+    - [Code review checklist](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-review-checklist)
 - [Release process](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#release-process)
 - [Issue handling](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#issue-handling)
 - [List of open questions](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#open-questions)
@@ -28,7 +30,7 @@ New code in pull requests should be thoroughly documented. Here is a checklist t
 - Are data structures and units of measurement explained?
 - Is there any incomplete code? If so, should it be removed or flagged with a suitable marker like ‘TODO’?
 
-# Develop a new feature
+# Workflow process
 ## Quick Reference
 
 1. Fork the public repo, clone to local machine, configure "upstream" (done only once)
