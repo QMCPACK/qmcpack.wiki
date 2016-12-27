@@ -86,12 +86,22 @@ These could be automated on the server side (more robust but more CI resources),
 Any fork made from the project repo `github:QMCPACK:qmcpack:*` must be public, since the project repo itself is public. If private development is necessary, the following recipe will create a _copy_ of the project repository that anyone in the QMCPACK github organization will be able to read.
 
 1. Under the QMCPACK/ namespace on Github, click the new repository button.
-    
+
+    [[images/new_repo_arrow.png]]
+
 2. Pick a name (e.g. "bobs_private_qmcpack"), and mark it as Private. Do not initialize with any README, .gitignore, license, or other files. 
     
+    [[images/create_repo_arrows.png]]
+
     This creates an empty repository at github.com/QMCPACK/bobs_private_qmcpack. Notice that this repository is kept under the "QMCPACK" Github account, not the user's Github account.
 
-3. Import the public repository using the "Import Repository" button on the github website.
+3. Import the public repository using the "Import Code" button on the github website
+
+    [[images/import_code_arrow.png]]
+    
+    and add the source repository's clone url
+
+    [[images/import_project_arrow.png]]
 
 4. Clone a local working copy of the now private "bobs_private_qmcpack" repository.
 
