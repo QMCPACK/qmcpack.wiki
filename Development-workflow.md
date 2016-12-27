@@ -76,6 +76,7 @@ Using `--global` is optional and places the supplied information into `~/.gitcon
         logfiles = log --name-status
         logdiff = log -p --stat
         l = log --graph --decorate --oneline
+        la = log --graph --decorate --oneline --all
         ls = ls-files
 
     [push]
