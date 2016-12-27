@@ -207,7 +207,7 @@ These could be automated on the server side (more robust but more CI resources),
 
 # Private repositories
 
-Any fork made from the project repo `github:QMCPACK:qmcpack:*` must be public, since the project repo itself is public. If private development is necessary, the following recipe will create a _copy_ of the project repository that anyone in the QMCPACK github organization will be able to read.
+Any fork made from the project repo github.com/QMCPACK/qmcpack must be public, since the project repo itself is public. If private development is necessary, the following recipe will create a _copy_ of the project repository that anyone in the QMCPACK github organization will be able to read.
 
 This process should only need to happen once per user, since all privately-developed features can use separate branches in this same repo.
 
