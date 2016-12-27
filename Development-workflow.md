@@ -239,11 +239,11 @@ Development can now take place in this local repository similarly to the process
 2. Clone and do development work
 3. Set up a public fork as a remote so that the topic branch can be made public
 
-        $ git remote add <remote_name> https://bob@github.com/bob/bobs_private_qmcpack.git
+        $ git remote add <remote_name> https://bob@github.com/bob/qmcpack.git
 
-4. Push finished topic branch to a public fork of the public project repo `github:QMCPACK:qmcpack:*`
+4. Push finished topic branch to a public fork github.com/bob/qmcpack
 
-        $ git push <remote_name> <featuer_branch>
+        $ git push <remote_name> <feature_branch>
 
 5. __([MGL] link to internal docs here about creating PRs)__ [Create a Pull Request](https://help.github.com/articles/creating-a-pull-request/)
 
@@ -253,7 +253,7 @@ Development can now take place in this local repository similarly to the process
 - No merge commits in PR (i.e. rebase or squash)?
 - How many code reviews required / upper limit on patch length for single reviews?
 - What are the test coverage requirements for new patches?
-- What are the documentation requirements for new patches? E.g. Doxygen?
+- What are the documentation requirements for new patches?
 
 # References
 This page takes content from Github help pages, existing QMCPACK documentation, and is heavily inspired by the Simpy development guide.
