@@ -108,6 +108,11 @@ Forking a repository will create a copy of it under your own GitHub user account
 
 ### Clone your QMCPACK fork
 
+    $ git clone https://github.com/github_user_id/qmcpack.git
+
+To avoid typing your username for remote git operations, you can modify the above command to add your GitHub user ID before the URL:
+
+    $ git clone https://github_user_id@github.com/github_user_id/qmcpack.git
 
 At this point, your git-QMCPACK development environment should be set up and ready for day-to-day development activities.
 
