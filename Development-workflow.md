@@ -1,6 +1,7 @@
 Contents:
 
-- [Code formatting in QMCPACK](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-formatting-in-qmcpack)
+- [Coding conventions in QMCPACK](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#coding-conventions-in-qmcpack)
+    - [Code formatting](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-formatting)
     - [Code documentation](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-documentation)
 - [Workflow process](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#develop-a-new-feature)
 - [Code reviews](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-reviews)
@@ -12,18 +13,20 @@ Contents:
 - [List of open questions](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#open-questions)
 - [References](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#references)
 
-# Code formatting in QMCPACK
+# Coding conventions in QMCPACK
+Some things aren't handled by ClangFormat. Here are some more general guidelines:
+- There should be no commented out code
+- Variable/function/class names should be self-documenting
+- squash typos/bugfixes out of intermediate commits
+
+## Code formatting
 __(TODO: pick a style)__
+__([MGL] summarize formatting rules)__
 New code submitted in pull requests should be neat and have a uniform formatting. To help with this, one can use the [ClangFormat](http://clang.llvm.org/docs/ClangFormat.html) tool that comes with the LLVM Clang compiler. It can be used as a command-line file processor, or it can integrate with most editors.
 
         $ clang-format -style=file <source.cpp>
 
 This will automatically use the `.clang-format` configuration file included with the QMCPACK source code.
-
-Some things aren't handled by ClangFormat. Here are some more general guidelines:
-- There should be no commented out code
-- Variable/function/class names should be self-documenting
-- squash typos/bugfixes out of intermediate commits
 
 ## Code documentation
 __([MGL] add info about Doxygen)__ 
