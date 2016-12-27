@@ -102,7 +102,12 @@ This configuration will cause the left side prompt to show the current branch na
 
 ### Clone your QMCPACK fork
 
+
+At this point, your git-QMCPACK development environment should be set up and ready for day-to-day development activities.
+
 ## Create a separate branch
+
+Now that your git-QMCPACK development environment is set up, day-to-day development can commence. This is a cyclic process that starts with creating a new branch for a feature, and ends when that feature branch gets merged into the public QMCPACK repository via a pull request.
 
 # Code reviews
 If you are asked to review a pull request, please try to have your comments or approval in by the same time (24hrs) of the next business day. This will help to keep discussion active.
