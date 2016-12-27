@@ -46,6 +46,49 @@ New code in pull requests should be thoroughly documented. Here is a checklist t
 
 # Workflow process
 
+## Setup your environment
+
+The steps in this section should be a one-time process. The first step in the recurrent day-to-day development of QMCPACK using git starts with the [Create a separate branch](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#create-a-separate-branch) step below.
+
+### Basic git settings
+
+Git attaches a name and email address to each commit in the logs, and this email address is also used to associate commits with the contributing GitHub account. Use the following commands on any machine where you will be using git for QMCPACK development (replacing your name an email as appropriate):
+
+    $ git config --global user.name "Firstname Lastname"
+    $ git config --global user.email "email@domain.com"
+
+Using `--global` is optional and places the supplied information into `~/.gitconfig` where more useful configuration can be added. Here is a simple `~/.gitconfig`.  Git has _many_ useful optional settings, see `$ git --help config` for more details.
+
+    [user]
+        name = Firstname Lastname
+        email = email@domain.com
+
+    [core]
+        whitespace=fix,-indent-with-non-tab,trailing-space,cr-at-eol
+        pager = less -RMFX
+        excludesfile = /home/bob/.gitignore
+
+    [alias]
+        st = status
+        ci = commit
+        co = checkout
+        br = branch
+        logfiles = log --name-status
+        logdiff = log -p --stat
+        l = log --graph --decorate --oneline
+        ls = ls-files
+
+    [push]
+        default = simple
+
+### Advanced git settings
+
+### Forking QMCPACK on Github
+
+### Clone your QMCPACK fork
+
+## Create a separate branch
+
 # Code reviews
 If you are asked to review a pull request, please try to have your comments or approval in by the same time (24hrs) of the next business day. This will help to keep discussion active.
 
