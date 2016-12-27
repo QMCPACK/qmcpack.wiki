@@ -31,7 +31,6 @@ Contents:
 Some things aren't handled in an automated way by ClangFormat. Here are some things to keep in mind for new code in pull requests:
 - There should be no commented out code
 - Variable/function/class names should be self-documenting
-- squash typos/bugfixes out of intermediate commits
 
 ## Code formatting
 __(TODO: pick a style)__
@@ -154,6 +153,8 @@ To see all of the branches in your local repository with some useful information
 ### Commit messages
 
 ### Tidying commits
+
+- squash typos/bugfixes out of intermediate commits
 
 ## Create a pull request
 
