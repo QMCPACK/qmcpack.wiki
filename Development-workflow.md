@@ -147,6 +147,22 @@ To see all of the branches in your local repository with some useful information
 
     $ git branch -vv 
 
+## Code modification and testing
+
+## Commit the changes
+
+### Commit messages
+
+### Tidying commits
+
+## Create a pull request
+
+### Pull request title and description
+
+### Updating pull requests
+
+### Synchronizing with develop _QMCPACK/qmcpack_
+
 # Code reviews
 If you are asked to review a pull request, please try to have your comments or approval in by the same time (24hrs) of the next business day. This will help to keep discussion active.
 
