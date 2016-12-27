@@ -48,7 +48,7 @@ Note that most of these things should be handled by the PR submitter before othe
 
 1. Is the new code adequately covered by appropriate tests, and do all CI tests pass?
 2. Does the code follow the QMCPACK [[formatting guidelines|QMCPACK-Development-Policies]]?
-3. Is the PR composed of a reasonable hunk? It should be the smallest possible, single logical feature that is complete enough to not break other parts of the application.
+3. Is the PR composed of a reasonable hunk? It should be a _single_ logical feature that is as small as possible without breaking other parts of the application.
 4. Is the code easily understood? Are class/variable/function names descriptive of what they do?
 5. Is the code adequately documented? (TODO: add link to documentation policies)
 6. Are invalid function inputs and return codes being checked and handled?
