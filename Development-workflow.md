@@ -83,6 +83,20 @@ Using `--global` is optional and places the supplied information into `~/.gitcon
 
 ### Advanced git settings
 
+You can see information about the current branch and state of a repository directly in a Bash or Zsh prompt using "git prompt" (https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh).  It only adds the git-related information to the prompt when the current directory is part of a git repository.  This is the excerpt from my .zshrc that configures the prompt:
+
+    source ~/.git-prompt.sh
+    setopt prompt_subst
+
+    export GIT_PS1_SHOWDIRTYSTATE=true
+    export GIT_PS1_SHOWUNTRACKEDFILES=true
+    export GIT_PS1_SHOWUPSTREAM="auto"
+    export GIT_PS1_SHOWCOLORHINTS=true
+
+    PROMPT='$WHITE%m$CYAN:$CYAN%3~$YELLOW$(__git_ps1 "(%s)")$CYAN-| $NOCOLOR'
+
+This configuration will cause the left side prompt to show the current branch name, if there are untracked files in the repository, if there are uncommitted changes in the repository, and whether the local branch is behind or ahead of the remote tracking branch.
+
 ### Forking QMCPACK on Github
 
 ### Clone your QMCPACK fork
