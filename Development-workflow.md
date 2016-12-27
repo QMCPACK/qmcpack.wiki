@@ -47,7 +47,7 @@ If you are asked to review a pull request, please try to have your comments or a
 Note that most of these things should be handled by the PR submitter before others review the code in order to make their job easier. 
 
 1. Is the new code adequately covered by appropriate tests, and do all CI tests pass?
-2. Does the code follow the QMCPACK [[formatting guidelines|QMCPACK-Development-Policies]]?
+2. Does the code follow the [QMCPACK coding conventions](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#coding-conventions-in-qmcpack)?
 3. Is the PR composed of a reasonable hunk? It should be a _single_ logical feature that is as small as possible without breaking other parts of the application.
 4. Is the code easily understood? Are class/variable/function names descriptive of what they do?
 5. Is the code adequately documented? (TODO: add link to documentation policies)
