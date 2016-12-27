@@ -46,6 +46,10 @@ New code in pull requests should be thoroughly documented. Here is a checklist t
 
 # Workflow process
 
+This section will first describe how to set up a git environment to use GitHub for QMCPACK development, and then how to use that environment to develop new features and contribute them back to the QMCPACK project.
+
+Once your git-QMCPACK development environment is set up, day-to-day development can commence. This is a cyclic process that starts with creating a new branch for a feature, and ends when that feature branch gets merged into the public QMCPACK repository via a pull request.
+
 ## Setup your environment
 
 The steps in this section should be a one-time process. The first step in the recurrent day-to-day development of QMCPACK using git starts with the [Create a separate branch](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#create-a-separate-branch) step below.
@@ -99,7 +103,6 @@ You can see information about the current branch and state of a repository direc
 This configuration will cause the left side prompt to show the current branch name, if there are untracked files in the repository, if there are uncommitted changes in the repository, and whether the local branch is behind or ahead of the remote tracking branch.
 
 ### Forking QMCPACK on Github
-
 In order to fork the QMCPACK repository, go to https://github.com/QMCPACK/qmcpack and press the "Fork" button in the upper right corner.
 
 [[images/fork_arrow.png]]
@@ -107,6 +110,7 @@ In order to fork the QMCPACK repository, go to https://github.com/QMCPACK/qmcpac
 Forking a repository will create a copy of it under your own GitHub user account where you will be able to publish your changes before submitting a pull request back to the original QMCPACK public code base.
 
 ### Clone your QMCPACK fork
+Cloning your QMCPACK fork will download the code to your local machine so that you can make edits. This downloads the entire repository (currently ~430MB).
 
     $ git clone https://github.com/github_user_id/qmcpack.git
 
@@ -118,7 +122,22 @@ At this point, your git-QMCPACK development environment should be set up and rea
 
 ## Create a separate branch
 
-Now that your git-QMCPACK development environment is set up, day-to-day development can commence. This is a cyclic process that starts with creating a new branch for a feature, and ends when that feature branch gets merged into the public QMCPACK repository via a pull request.
+All development in QMCPACK should take place in "topic branches" or "feature branches." These are created from the long-lived `develop` branch, and once completed, they will be merged back into `develop` via a pull request. Branch names should be a brief description of the branch's purpose, and could include an issue or bug number.
+
+To create a new branch from `develop`:
+
+    $ git checkout develop
+    $ git branch <new_branch_name>
+    $ git checkout <new_branch_name>
+
+or abbreviated as
+
+    $ git checkout develop
+    $ git checkout -b <new_branch_name>
+
+To see all of the branches in your local repository with some useful information about them, use
+
+    $ git branch -vv 
 
 # Code reviews
 If you are asked to review a pull request, please try to have your comments or approval in by the same time (24hrs) of the next business day. This will help to keep discussion active.
