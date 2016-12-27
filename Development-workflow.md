@@ -3,6 +3,8 @@ Contents:
 - [Code formatting in QMCPACK](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-formatting-in-qmcpack)
 - [Develop a new feature](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#develop-a-new-feature)
 - [Code reviews](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-reviews)
+- [Release process](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#release-process)
+- [Issue handling](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#issue-handling)
 - [References](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#references)
 
 # Code formatting in QMCPACK
@@ -108,6 +110,9 @@ These could be automated on the server side (more robust but more CI resources),
 - copyright information
 - code formatting
 
+# Release process
+
+# Issue handling
 
 # References
 This page takes content from Github help pages, existing QMCPACK documentation, and is heavily inspired by the Simpy development guide.
