@@ -14,7 +14,7 @@ Contents:
 - [References](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#references)
 
 # Coding conventions in QMCPACK
-Some things aren't handled by ClangFormat. Here are some more general guidelines:
+Some things aren't handled in an automated way by ClangFormat. Here are some things to keep in mind for new code in pull requests:
 - There should be no commented out code
 - Variable/function/class names should be self-documenting
 - squash typos/bugfixes out of intermediate commits
