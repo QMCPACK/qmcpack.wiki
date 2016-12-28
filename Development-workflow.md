@@ -334,7 +334,7 @@ This process should only need to happen once per user, since all privately-devel
 Development can now take place in this local repository similarly to the process described for public forks in [Workflow process](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#workflow-process).  
 
 ## Push to public fork
-However, when the topic branch from this private repo is to be submitted back to the public project "qmcpack" repository, it must be pushed to a user's public fork, from which a pull request can be submitted as usual. At this point (after pushing the branch to a public repository), the privately-developed branch is now visible to the public.
+However, when a topic branch from this private repo is to be submitted back to the public project "qmcpack" repository, it must be pushed to a user's public fork, from which a pull request can be submitted as usual. At this point (after pushing the branch to a public repository), the privately-developed branch is now visible to the public.
 
 1. (Assume private repo "bobs_private_qmcpack" has been created by the process described above)
 2. Clone and do development work
