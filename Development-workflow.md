@@ -162,7 +162,7 @@ During development, there are a few git tools/commands that can be used to help 
 | `$ git diff` | see changes in the working directory vs. the previous commit |
 | `$ git diff --staged` | see changes in the index vs. the previous commit |
 | `$ git commit` | locally commit the changes staged in the index |
-| `$ git commit -a` | locally commit all changed/deleted files (automatically stage) |
+| `$ git commit -a` | commit all changed/deleted files (automatically stage) |
 | `$ git commit --interactive` | interactively commit parts of changed files |
 
 ### Commit messages
