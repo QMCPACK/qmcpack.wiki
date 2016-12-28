@@ -4,6 +4,7 @@ Contents:
     - [Code formatting](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-formatting)
     - [Code documentation](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-documentation)
 - [Workflow process](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#workflow-process)
+    - [Workflow summary](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#workflow-summary)
     - [Setup your environment](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#setup-your-environment)
         - [Basic git settings](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#basic-git-settings)
         - [Advanced git settings](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#advanced-git-settings)
@@ -58,6 +59,17 @@ New code in pull requests should be thoroughly documented. Here is a checklist t
 This section will first describe how to set up a git environment to use GitHub for QMCPACK development, and then how to use that environment to develop new features and contribute them back to the QMCPACK project.
 
 Once your git-QMCPACK development environment is set up, day-to-day development can commence. This is a cyclic process that starts with creating a new branch for a feature, and ends when that feature branch gets merged into the public QMCPACK repository via a pull request.
+
+## Workflow summary
+
+1. Fork the project from QMCPACK/qmcpack to create your copy gituser/qmcpack
+2. Clone the code from gituser/qmcpack: `git clone <repo_url>`
+3. Create a new branch for your bugfix, feature, or enhancement: `git branch <feautre_branch>`
+4. Switch your workspace to a newly created branch: `git checkout <feature_branch>`
+5. Commit your changes: `git commit .`
+6. Push the changes in your branch to your copy gituser/qmcpack : `git push origin <feature_branch>`. If the default upstream for the branch is not defined, add the `-u` flag to the `git push` command. This flag sets default upstream for the branch.
+7. Submit your change to the QMCPACK/qmcpack by opening a pull request. After submitting the PR, the code is reviewed by the reviewers/maintainers. Once the reviewers and PR author reach an agreement, the author asks a maintainer to merge the changes.
+8. After the PR is merged, delete the branch: `git push origin :<feature_branch>` and/or `git branch -d <feautre_branch>`
 
 ## Setup your environment
 
@@ -262,6 +274,18 @@ If you do need to update your feature branch for one of the reasons listed above
 
         $ git checkout <feature_branch>
         $ git pull upstream develop
+
+## Delete the branch
+
+Once the branch has been merged into the 'develop' branch QMCPACK/qmcpack from the pull request, you may now delete the branch from your local and/or forked GitHub repositories.
+
+To delete a branch in your local repository:
+
+    $ git branch -d <feature_branch>
+
+To delete the branch from your remote GitHub fork, you push a null branch:
+
+    $ git push origin :<feature_branch>
 
 # Code reviews
 If you are asked to review a pull request, please try to have your comments or approval in by the same time (24hrs) of the next business day. This will help to keep discussion active.
