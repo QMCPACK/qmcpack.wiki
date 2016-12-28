@@ -344,7 +344,7 @@ However, when the topic branch from this private repo is to be submitted back to
 
         $ git push <remote_name> <feature_branch>
 
-5. __([MGL] link to internal docs here about creating PRs)__ [Create a Pull Request](https://help.github.com/articles/creating-a-pull-request/)
+5. [Create a Pull Request](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#create-a-pull-request)
 
 # Open questions
 
