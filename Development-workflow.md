@@ -206,7 +206,7 @@ If you followed the steps above, your GitHub qmcpack fork will be automatically 
 
 1. Push your branch that has the new feature to your forked qmcpack repository on GitHub. 
 
-    $ git push -u origin <new_branch_name>
+    $ git push -u origin <feature_branch>
 
 2. Create the pull request using the GitHub web interface. Once you have pushed your branch to GitHub, several buttons will show up that allow you to start a pull request. They all eventually accomplish the same thing.
 
