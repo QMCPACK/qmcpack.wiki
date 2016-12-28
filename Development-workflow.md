@@ -218,7 +218,6 @@ See also [GitHub's "How to write the perfect pull request"](https://github.com/b
     - In the PR description or later discussion, you can @mention users or teams that you want to be aware.
 
 ### Updating pull requests
-__(TODO: squash new commits to update PRs?)__
 It is very common to need to make changes to the code after the pull request has been submitted, e.g. as a result of code-review and discussion. To update the pull request with new code, simply make the changes in the same branch, commit, and push the new commits to GitHub. 
 
     $ git commit
@@ -229,6 +228,35 @@ Note that if you edit your commit history of the branch under PR in any way, you
     $ git push -f
 
 ### Synchronizing with develop _QMCPACK/qmcpack_
+
+Once in a while, you will need to sync your branch with 'develop' from the original QMCPACK/qmcpack repository. This can happen when:
+
+- Someone tells you that there are merge conflicts
+- GitHub/Travis/Jenkins tells you that your branch could not be automatically merged
+- You need some new change from 'develop' that was made/merged after you started your branch.
+
+Note that you shouldn't make a habit of merging 'develop' into your feature branch every time there is an update - only if you think it is necessary. Hopefully your feature branches don't very long anyway, so this issue is mitigated.
+
+If you do need to update your feature branch for one of the reasons listed above, you simply need to merge 'develop' from upstream (QMCPACK/qmcpack).
+
+1. Be sure that you have your local repository configured to see the upstream branches. If you followed the setup in this guide, GitHub should have configured this for you automatically.
+
+    $ git remote -v
+    origin	https://grahamlopez@github.com/grahamlopez/qmcpack.git (fetch)
+    origin	https://grahamlopez@github.com/grahamlopez/qmcpack.git (push)
+    upstream	https://grahamlopez@github.com/QMCPACK/qmcpack (fetch)
+    upstream	https://grahamlopez@github.com/QMCPACK/qmcpack (push)
+
+2. Pull new changes from the upstream repository into your local repository.
+
+    $ git checkout <feature_branch>
+    $ git fetch upstream
+    $ git merge upstream/develop
+
+    or it can be done in one step
+
+    $ git checkout <feature_branch>
+    $ git pull upstream develop
 
 # Code reviews
 If you are asked to review a pull request, please try to have your comments or approval in by the same time (24hrs) of the next business day. This will help to keep discussion active.
