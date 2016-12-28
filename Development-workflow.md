@@ -149,7 +149,22 @@ To see all of the branches in your local repository with some useful information
 
 ## Code modification and testing
 
+__(TODO: add information about how/why/when to run the different types of QMCPACK tests)__
+
 ## Commit the changes
+
+During development, there are a few git tools/commands that can be used to help manage and organize code commits.
+
+| | |
+|--- | --- |
+| `$ git status` | check which files have been changed |
+
+- `$ git add new_file.cpp`  add new files to the index to be committed 
+- `$ git diff`  see changes in the working directory vs. the previous commit
+- `$ git diff --staged`  see changes staged in the index vs. the previous commit
+- `$ git commit`  locally commit the changes staged in the index
+- `git commit -a`  locally commit all changed and deleted files in the working directory (automatic staging)
+- `git commit --interactive`  interactively commit certain parts of changed files
 
 ### Commit messages
 
@@ -158,6 +173,8 @@ To see all of the branches in your local repository with some useful information
 - squash typos/bugfixes out of intermediate commits
 
 ## Create a pull request
+
+After you are confident that your branch passes all tests and follows the [Coding conventions in QMCPACK](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#coding-conventions-in-qmcpack), you are ready to submit a pull request.
 
 ### Pull request title and description
 
