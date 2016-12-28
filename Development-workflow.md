@@ -218,6 +218,10 @@ See also [GitHub's "How to write the perfect pull request"](https://github.com/b
     - If you include [auto-close syntax](https://help.github.com/articles/closing-issues-via-commit-messages/) in the description, the corresponding GitHub issue in the same repository will be automatically closed when the PR is merged. This syntax doesn't work in the pull request discussion.
     - In the PR description or later discussion, you can @mention users or teams that you want to be aware.
 
+It is also recommended that you request the appropriate reviewer(s) that will have some prior expertise about the changes being added by the pull request.
+
+[[images/pull_request_config.png]]
+
 ### Updating pull requests
 It is very common to need to make changes to the code after the pull request has been submitted, e.g. as a result of code-review and discussion. To update the pull request with new code, simply make the changes in the same branch, commit, and push the new commits to GitHub. 
 
