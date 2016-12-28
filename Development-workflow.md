@@ -158,7 +158,7 @@ During development, there are a few git tools/commands that can be used to help 
 | | |
 | ---- | ---- |
 | `$ git status` | check which files have been changed |
-| `$ git add new_file.cpp` | add new files to the index to be committed |
+| `$ git add new_file.cpp` | add new and changed files to the index to be committed |
 | `$ git diff` | see changes in the working directory vs. the previous commit |
 | `$ git diff --staged` | see changes in the index vs. the previous commit |
 | `$ git commit` | locally commit the changes staged in the index |
