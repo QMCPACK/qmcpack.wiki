@@ -110,7 +110,7 @@ Using `--global` is optional and places the supplied information into `~/.gitcon
 
 ### Advanced git settings
 
-You can see information about the current branch and state of a repository directly in a Bash or Zsh prompt using "git prompt" (https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh).  It only adds the git-related information to the prompt when the current directory is part of a git repository.  This is the excerpt from my .zshrc that configures the prompt:
+You can see information about the current branch and state of a repository directly in a Bash or Zsh prompt using "git prompt" (https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh).  It only adds the git-related information to the prompt when the current directory is part of a git repository. Instructions for BASH-family shells are included in the script. This is the excerpt from my .zshrc that configures the prompt:
 
     source ~/.git-prompt.sh
     setopt prompt_subst
