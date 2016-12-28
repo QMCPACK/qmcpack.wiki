@@ -19,6 +19,7 @@ Contents:
         - [Pull request title and description](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#pull-request-title-and-description)
         - [Updating pull requests](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#updating-pull-requests)
         - [Synchronizing with develop _QMCPACK/qmcpack_](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#synchronizing-with-develop-qmcpackqmcpack)
+    - [Delete the branch](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#delete-the-branch)
 - [Code reviews](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-reviews)
     - [Code review checklist](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-review-checklist)
     - [Handling pull requests](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#handling-pull-requests)
