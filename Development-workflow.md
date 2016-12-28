@@ -214,10 +214,19 @@ See also [GitHub's "How to write the perfect pull request"](https://github.com/b
     - Prefix the title with "[WIP]" if you don't want the PR merged yet, but do want some discussion or code review for your work. You can close the PR to keep working, or remove the "[WIP]" prefix when it is ready to be considered for merge.
 - The description describes what you have done.
     - Include references to issues and bugs with "#1234", and GitHub will automatically create the link for you. This syntax also works in the PR discussion.
-    - If you include [automatic close syntax](https://help.github.com/articles/closing-issues-via-commit-messages/) in the description, the corresponding GitHub issue in the same repository will be automatically closed when the PR is merged. This syntax doesn't work in the pull request discussion.
+    - If you include [auto-close syntax](https://help.github.com/articles/closing-issues-via-commit-messages/) in the description, the corresponding GitHub issue in the same repository will be automatically closed when the PR is merged. This syntax doesn't work in the pull request discussion.
     - In the PR description or later discussion, you can @mention users or teams that you want to be aware.
 
 ### Updating pull requests
+__(TODO: squash new commits to update PRs?)__
+It is very common to need to make changes to the code after the pull request has been submitted, e.g. as a result of code-review and discussion. To update the pull request with new code, simply make the changes in the same branch, commit, and push the new commits to GitHub. 
+
+    $ git commit
+    $ git push
+
+Note that if you edit your commit history of the branch under PR in any way, you will need to force push.
+
+    $ git push -f
 
 ### Synchronizing with develop _QMCPACK/qmcpack_
 
