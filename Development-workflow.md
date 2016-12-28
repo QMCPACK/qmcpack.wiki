@@ -156,14 +156,14 @@ __(TODO: add information about how/why/when to run the different types of QMCPAC
 During development, there are a few git tools/commands that can be used to help manage and organize code commits.
 
 | | |
-|--- | --- |
+| --- | --- |
 | `$ git status` | check which files have been changed |
 | `$ git add new_file.cpp` | add new files to the index to be committed |
 | `$ git diff` | see changes in the working directory vs. the previous commit |
-| `$ git diff --staged` | see changes staged in the index vs. the previous commit |
+| `$ git diff --staged` | see changes in the index vs. the previous commit |
 | `$ git commit` | locally commit the changes staged in the index |
-| `$ git commit -a` | locally commit all changed and deleted files in the working directory (automatic staging) |
-| `$ git commit --interactive` | interactively commit certain parts of changed files |
+| `$ git commit -a` | locally commit all changed/deleted files in the working directory (automatic staging) |
+| `$ git commit --interactive` | interactively commit parts of changed files |
 
 ### Commit messages
 
