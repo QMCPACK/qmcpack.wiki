@@ -149,13 +149,13 @@ All development in QMCPACK should take place in "topic branches" or "feature bra
 To create a new branch from `develop`:
 
     $ git checkout develop
-    $ git branch <new_branch_name>
-    $ git checkout <new_branch_name>
+    $ git branch <feature_branch>
+    $ git checkout <feature_branch>
 
 or abbreviated as
 
     $ git checkout develop
-    $ git checkout -b <new_branch_name>
+    $ git checkout -b <feature_branch>
 
 To see all of the branches in your local repository with some useful information about them, use
 
@@ -206,7 +206,7 @@ If you followed the steps above, your GitHub qmcpack fork will be automatically 
 
 1. Push your branch that has the new feature to your forked qmcpack repository on GitHub. 
 
-    $ git push -u origin <feature_branch>
+        $ git push -u origin <feature_branch>
 
 2. Create the pull request using the GitHub web interface. Once you have pushed your branch to GitHub, several buttons will show up that allow you to start a pull request. They all eventually accomplish the same thing.
 
@@ -309,7 +309,7 @@ Note that most of these things should be handled by the PR submitter before othe
 Here is an outline of the process:
 
 1. PR comes in for 'develop'
-2. CI and github checks
+2. CI and GitHub checks
     - if clean merge or CI failures go unanswered, maintainer asks submitter to fix, and eventually rejects PR.
 3. maintainer does quick sanity checks
     - patch is rasonably sized (smallest possible complete logical feature)
@@ -333,7 +333,7 @@ These could be automated on the server side (more robust but more CI resources),
 
 # Private repositories
 
-Any fork made from the project repo github.com/QMCPACK/qmcpack must be public, since the project repo itself is public. If private development is necessary, the following recipe will create a _copy_ of the project repository that anyone in the QMCPACK github organization will be able to read.
+Any fork made from the project repo github.com/QMCPACK/qmcpack must be public, since the project repo itself is public. If private development is necessary, the following recipe will create a _copy_ of the project repository that anyone in the QMCPACK GitHub organization will be able to read.
 
 ## Create private repo
 This process should only need to happen once per user, since all privately-developed features can use separate branches in this same repo.
@@ -346,9 +346,9 @@ This process should only need to happen once per user, since all privately-devel
     
     [[images/create_repo_arrows.png]]
 
-    This creates an empty repository at github.com/QMCPACK/bobs_private_qmcpack. Notice that this repository is kept under the "QMCPACK" Github account, not the user's Github account.
+    This creates an empty repository at github.com/QMCPACK/bobs_private_qmcpack. Notice that this repository is kept under the "QMCPACK" GitHub account, not the user's Github account.
 
-3. Import the public repository using the "Import Code" button on the github website
+3. Import the public repository using the "Import Code" button on the GitHub website
 
     [[images/import_code_arrow.png]]
     
@@ -385,4 +385,4 @@ However, when a topic branch from this private repo is to be submitted back to t
 - What are the documentation requirements for new patches?
 
 # References
-This page takes content from Github help pages, existing QMCPACK documentation, and is heavily inspired by the Simpy development guide.
+This page takes content from GitHub help pages, existing QMCPACK documentation, and is heavily inspired by the Simpy development guide.
