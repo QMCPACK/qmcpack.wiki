@@ -64,11 +64,11 @@ Once your git-QMCPACK development environment is set up, day-to-day development 
 ## Workflow summary
 
 1. Fork the project from QMCPACK/qmcpack to create your copy gituser/qmcpack
-2. Clone the code from gituser/qmcpack: `git clone <repo_url>`
+2. Clone the code from github_user_id/qmcpack: `git clone <repo_url>`
 3. Create a new branch for your bugfix, feature, or enhancement: `git branch <feautre_branch>`
 4. Switch your workspace to a newly created branch: `git checkout <feature_branch>`
 5. Commit your changes: `git commit .`
-6. Push the changes in your branch to your copy gituser/qmcpack : `git push origin <feature_branch>`. If the default upstream for the branch is not defined, add the `-u` flag to the `git push` command. This flag sets default upstream for the branch.
+6. Push the changes in your branch to your copy github_user_id/qmcpack : `git push origin <feature_branch>`. If the default upstream for the branch is not defined, add the `-u` flag to the `git push` command. This flag sets default upstream for the branch.
 7. Submit your change to the QMCPACK/qmcpack by opening a pull request. After submitting the PR, the code is reviewed by the reviewers/maintainers. Once the reviewers and PR author reach an agreement, the author asks a maintainer to merge the changes.
 8. After the PR is merged, delete the branch: `git push origin :<feature_branch>` and/or `git branch -d <feautre_branch>`
 
