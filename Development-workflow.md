@@ -241,22 +241,22 @@ If you do need to update your feature branch for one of the reasons listed above
 
 1. Be sure that you have your local repository configured to see the upstream branches. If you followed the setup in this guide, GitHub should have configured this for you automatically.
 
-    $ git remote -v
-    origin	https://grahamlopez@github.com/grahamlopez/qmcpack.git (fetch)
-    origin	https://grahamlopez@github.com/grahamlopez/qmcpack.git (push)
-    upstream	https://grahamlopez@github.com/QMCPACK/qmcpack (fetch)
-    upstream	https://grahamlopez@github.com/QMCPACK/qmcpack (push)
+        $ git remote -v
+        origin	https://grahamlopez@github.com/grahamlopez/qmcpack.git (fetch)
+        origin	https://grahamlopez@github.com/grahamlopez/qmcpack.git (push)
+        upstream	https://grahamlopez@github.com/QMCPACK/qmcpack (fetch)
+        upstream	https://grahamlopez@github.com/QMCPACK/qmcpack (push)
 
 2. Pull new changes from the upstream repository into your local repository.
 
-    $ git checkout <feature_branch>
-    $ git fetch upstream
-    $ git merge upstream/develop
+        $ git checkout <feature_branch>
+        $ git fetch upstream
+        $ git merge upstream/develop
 
-    or it can be done in one step
+    or the update can be done in one step
 
-    $ git checkout <feature_branch>
-    $ git pull upstream develop
+        $ git checkout <feature_branch>
+        $ git pull upstream develop
 
 # Code reviews
 If you are asked to review a pull request, please try to have your comments or approval in by the same time (24hrs) of the next business day. This will help to keep discussion active.
