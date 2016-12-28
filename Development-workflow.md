@@ -24,6 +24,7 @@ Contents:
 - [Release process](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#release-process)
 - [Issue handling](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#issue-handling)
 - [Private repositories](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#private-repositories)
+    - [Create private repo](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#create-private-repo)
     - [Push to public fork](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#push-to-public-fork)
 - [List of open questions](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#open-questions)
 - [References](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#references)
@@ -305,6 +306,7 @@ These could be automated on the server side (more robust but more CI resources),
 
 Any fork made from the project repo github.com/QMCPACK/qmcpack must be public, since the project repo itself is public. If private development is necessary, the following recipe will create a _copy_ of the project repository that anyone in the QMCPACK github organization will be able to read.
 
+## Create private repo
 This process should only need to happen once per user, since all privately-developed features can use separate branches in this same repo.
 
 1. Under the QMCPACK/ namespace on Github, click the new repository button.
