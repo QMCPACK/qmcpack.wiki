@@ -167,9 +167,22 @@ During development, there are a few git tools/commands that can be used to help 
 
 ### Commit messages
 
+A git commit message has two parts: a summary (the first line) and the description. 
+
+__Formatting the commit message__
+- There should be a single line summary of 71 characters or less which allows the one-line form of the `git log` utility to display the summary without wrapping.
+- A blank line separates the summary and the body.
+- All lines of the body should be a maximum of 78 characters to display correctly in all terminal types and online tools.
+
+There are several things that make a truly excellent commit message. Projects that consistently make an effort at good commit messages are much more pleasant to work with than those whose histories have "bug fix," "typo," and "new feature" throughout.
+
+- The first line summary should give a brief description of what the commit does. `git log --oneline` and many parts of GitHub only show the first line of the commit, so it is important that the summary be as useful as possible.
+- The summary can be given a larger context using a colon by convention. For example, "inverse update: added cublas capability to Fahy algorithm" This isn't mandatory since the files changed by a commit can be easily gotten, but it adds convenience when scanning through the logs.
+- The description should be written in plain English and give details as to what the commit does, known issues, and an example if possible.
+
 ### Tidying commits
 
-- squash typos/bugfixes out of intermediate commits
+__([MGL] squash typos/bugfixes out of intermediate commits)__
 
 ## Create a pull request
 
