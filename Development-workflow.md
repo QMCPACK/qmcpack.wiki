@@ -205,8 +205,17 @@ If you followed the steps above, your GitHub qmcpack fork will be automatically 
 
 ### Pull request title and description
 
+Just like commit messages, the pull request title and description should provide good documentation and historical reference.
 
 See also [GitHub's "How to write the perfect pull request"](https://github.com/blog/1943-how-to-write-the-perfect-pull-request) page.
+
+- The title should be brief and descriptive.
+    - Do not reference issues or bug numbers in the title. These go in the description.
+    - Prefix the title with "[WIP]" if you don't want the PR merged yet, but do want some discussion or code review for your work.
+- The description describes what you have done.
+    - Include references to issues and bugs with "#1234", and GitHub will automatically create the link for you. This syntax also works in the PR discussion.
+    - If you include [automatic close syntax](https://help.github.com/articles/closing-issues-via-commit-messages/) in the description, the corresponding GitHub issue in the same repository will be automatically closed when the PR is merged. This syntax doesn't work in the pull request discussion.
+    - You can @mention users or teams that you want to see the discussion.
 
 ### Updating pull requests
 
@@ -214,6 +223,8 @@ See also [GitHub's "How to write the perfect pull request"](https://github.com/b
 
 # Code reviews
 If you are asked to review a pull request, please try to have your comments or approval in by the same time (24hrs) of the next business day. This will help to keep discussion active.
+
+Also checkout the [thoughtbot guide to code-reviews](https://github.com/thoughtbot/guides/tree/master/code-review).
 
 ## Code review checklist
 Note that most of these things should be handled by the PR submitter before others review the code in order to make their job easier. 
