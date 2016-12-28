@@ -211,7 +211,7 @@ See also [GitHub's "How to write the perfect pull request"](https://github.com/b
 
 - The title should be brief and descriptive.
     - Do not reference issues or bug numbers in the title. These go in the description.
-    - Prefix the title with "[WIP]" if you don't want the PR merged yet, but do want some discussion or code review for your work.
+    - Prefix the title with "[WIP]" if you don't want the PR merged yet, but do want some discussion or code review for your work. You can close the PR to keep working, or remove the "[WIP]" prefix when it is ready to be considered for merge.
 - The description describes what you have done.
     - Include references to issues and bugs with "#1234", and GitHub will automatically create the link for you. This syntax also works in the PR discussion.
     - If you include [automatic close syntax](https://help.github.com/articles/closing-issues-via-commit-messages/) in the description, the corresponding GitHub issue in the same repository will be automatically closed when the PR is merged. This syntax doesn't work in the pull request discussion.
