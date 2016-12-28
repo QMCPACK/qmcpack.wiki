@@ -270,7 +270,7 @@ Note that most of these things should be handled by the PR submitter before othe
 2. Does the code follow the [QMCPACK coding conventions](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#coding-conventions-in-qmcpack)?
 3. Is the PR composed of a reasonable hunk? It should be a _single_ logical feature that is as small as possible without breaking other parts of the application.
 4. Is the code easily understood? Are class/variable/function names descriptive of what they do?
-5. Is the code adequately documented? (TODO: add link to documentation policies)
+5. Is the code adequately documented? See [Code documentation].(https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-documentation)
 6. Are invalid function inputs and return codes being checked and handled?
 7. Are any new dependencies being introduced, and can they be avoided?
 8. Is anything being reimplemented or duplicated that the submitter may not be aware of?
@@ -348,15 +348,10 @@ However, when the topic branch from this private repo is to be submitted back to
 
 # Open questions
 
-- Squash commits before pull request?
-- No merge commits in PR (i.e. rebase or squash)?
+- Limit PRs to 500 lines?
 - How many code reviews required / upper limit on patch length for single reviews?
 - What are the test coverage requirements for new patches?
 - What are the documentation requirements for new patches?
 
 # References
 This page takes content from Github help pages, existing QMCPACK documentation, and is heavily inspired by the Simpy development guide.
-
-| | |
-| ---- | ---- |
-| [1] | https://github.com/sympy/sympy/wiki/Development-workflow |
