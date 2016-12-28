@@ -188,6 +188,21 @@ __([MGL] squash typos/bugfixes out of intermediate commits)__
 
 After you are confident that your branch passes all tests and follows the [Coding conventions in QMCPACK](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#coding-conventions-in-qmcpack), you are ready to submit a pull request.
 
+If you followed the steps above, your GitHub qmcpack fork will be automatically set up as "origin" in your local git repository. ("origin" refers by default to the remote repository that the local repository was cloned from using `git clone`)
+
+1. Push your branch that has the new feature to your forked qmcpack repository on GitHub. 
+
+    $ git push -u origin <new_branch_name>
+
+2. Create the pull request using the GitHub web interface. Once you have pushed your branch to GitHub, several buttons will show up that allow you to start a pull request. They all eventually accomplish the same thing.
+
+    [[images/create_pull_request_arrows.png]]
+
+    On the next screen, there may not be any changes shown. Be sure to specify the correct source and destination branches for the pull request using the drop down menus.
+
+    [[images/specify_branches_arrows.png]]
+
+
 ### Pull request title and description
 
 ### Updating pull requests
