@@ -205,6 +205,9 @@ If you followed the steps above, your GitHub qmcpack fork will be automatically 
 
 ### Pull request title and description
 
+
+See also [GitHub's "How to write the perfect pull request"](https://github.com/blog/1943-how-to-write-the-perfect-pull-request) page.
+
 ### Updating pull requests
 
 ### Synchronizing with develop _QMCPACK/qmcpack_
