@@ -73,7 +73,7 @@ Once your git-QMCPACK development environment is set up, day-to-day development 
 4. Switch your workspace to a newly created branch: `git checkout <feature_branch>`
 5. Commit your changes: `git commit`
 6. Push the changes in your branch to your copy github_user_id/qmcpack : `git push origin <feature_branch>`. If the default upstream for the branch is not defined, add the `-u` flag to the `git push` command. This flag sets default upstream for the branch.
-7. Submit your change to the QMCPACK/qmcpack by opening a pull request. After submitting the PR, the code is reviewed by the reviewers/maintainers. Once the reviewers and PR author reach an agreement, the author asks a maintainer to merge the changes.
+7. Submit your change to the QMCPACK/qmcpack by opening a pull request. After submitting the PR, the code is reviewed by the reviewers/maintainers according to the [Code review checklist](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-review-checklist). Once the reviewers and PR author reach an agreement, the author asks a maintainer to merge the changes.
 8. After the PR is merged, delete the branch: `git push origin :<feature_branch>` and/or `git branch -d <feature_branch>`
 
 ## Setup your environment
