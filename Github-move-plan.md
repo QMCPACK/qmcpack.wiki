@@ -12,9 +12,9 @@
 
 # Prior to move
 * [DONE, MD] Create QMCRobot user on github, add to QMCPACK organization
-* [MD] Update ticket import script to set status of issues to closed/complete if completed in assembla
-* [MD] Verify AFQMC code builds (or is disabled, as appropriate) with complex, mixed precision, and GPU
-* [MD] Merge AFQMC to trunk after build verification fixed. Keep AFQMC disabled by default since not documented
+* [DONE, MD] Update ticket import script to set status of issues to closed/complete if completed in assembla
+* [DONE, MD] Verify AFQMC code builds (or is disabled, as appropriate) with complex, mixed precision, and GPU
+* [DONE, MD] Merge AFQMC to trunk after build verification fixed. Keep AFQMC disabled by default since not documented
 * [DONE, PK] Identify current email addresses of as many previous contributors as possible
 * [DONE, PK] Email all contributors – github email needed. Or no connection made on specified date. Mention citation paper in same email. https://app.assembla.com/spaces/ecp-qmcpack/wiki/Known_SVN_committers_for_GitHub_Transition
 * [PK] Add active CMS & ECP contributors to QMCPACK organization, others as external collaborators
