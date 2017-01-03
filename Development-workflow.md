@@ -34,21 +34,25 @@ Contents:
 # Coding conventions in QMCPACK
 Some things aren't handled in an automated way by ClangFormat. Here are some things to keep in mind for new code in pull requests:
 - There should be no commented out code
+    - Test code should be moved to unit tests so that it stays up-to-date with changes in the code that is being tested.
+    - Alternate implementations should have their own code paths and be tested with unit tests.
 - Variable/function/class names should be self-documenting
 
 ## Code formatting
 __(TODO: pick a style)__
-__([MGL] summarize formatting rules)__
 New code submitted in pull requests should be neat and have a uniform formatting. To help with this, one can use the [ClangFormat](http://clang.llvm.org/docs/ClangFormat.html) tool that comes with the LLVM Clang compiler. It can be used as a command-line file processor, or it can integrate with most editors.
 
-        $ clang-format -style=file <source.cpp>
+        $ clang-format -i <source.cpp>
 
-This will automatically use the `.clang-format` configuration file included with the QMCPACK source code.
+This will format 'source.cpp' in-place (over-writing the original) automatically using the `.clang-format` configuration file included with the QMCPACK source code. This custom style is based from the default LLVM style (http://llvm.org/docs/CodingStandards.html), with the following minor changes:
+
+- place all opening curly brackets on the next line (similar to most of current qmcpack source code)
+- allow short if statements, loops, and case labels on a single line
+- aligns consecutive trailing comments and assigment statements at the assignment operator (vertical blocking format helps with quickly scanning the code)
 
 ## Code documentation
-__([MGL] add info about Doxygen)__ 
-New code in pull requests should be thoroughly documented. Here is a checklist to consider:
-- Do comments exist and describe the intent of the code?
+New code in pull requests should be thoroughly documented using Doxygen. Here is a checklist to consider:
+- Do comments exist and describe the _intent_ of the code?
 - Are all functions commented?
 - Is any unusual behavior or edge-case handling described?
 - Is the use and function of third-party libraries documented?
@@ -65,12 +69,12 @@ Once your git-QMCPACK development environment is set up, day-to-day development 
 
 1. Fork the project from QMCPACK/qmcpack to create your copy gituser/qmcpack
 2. Clone the code from github_user_id/qmcpack: `git clone <repo_url>`
-3. Create a new branch for your bugfix, feature, or enhancement: `git branch <feautre_branch>`
+3. Create a new branch for your bugfix, feature, or enhancement: `git branch <feature_branch>`
 4. Switch your workspace to a newly created branch: `git checkout <feature_branch>`
-5. Commit your changes: `git commit .`
+5. Commit your changes: `git commit`
 6. Push the changes in your branch to your copy github_user_id/qmcpack : `git push origin <feature_branch>`. If the default upstream for the branch is not defined, add the `-u` flag to the `git push` command. This flag sets default upstream for the branch.
 7. Submit your change to the QMCPACK/qmcpack by opening a pull request. After submitting the PR, the code is reviewed by the reviewers/maintainers. Once the reviewers and PR author reach an agreement, the author asks a maintainer to merge the changes.
-8. After the PR is merged, delete the branch: `git push origin :<feature_branch>` and/or `git branch -d <feautre_branch>`
+8. After the PR is merged, delete the branch: `git push origin :<feature_branch>` and/or `git branch -d <feature_branch>`
 
 ## Setup your environment
 
@@ -298,7 +302,7 @@ Note that most of these things should be handled by the PR submitter before othe
 
 1. Is the new code adequately covered by appropriate tests, and do all CI tests pass?
 2. Does the code follow the [QMCPACK coding conventions](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#coding-conventions-in-qmcpack)?
-3. Is the PR composed of a reasonable hunk? It should be a _single_ logical feature that is as small as possible without breaking other parts of the application.
+3. Is the PR composed of a reasonable hunk (less than 200 lines)? It should be a _single_ logical feature that is as small as possible without breaking other parts of the application.
 4. Is the code easily understood? Are class/variable/function names descriptive of what they do?
 5. Is the code adequately documented? See [Code documentation](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-documentation).
 6. Are invalid function inputs and return codes being checked and handled?
@@ -329,7 +333,11 @@ These could be automated on the server side (more robust but more CI resources),
 
 # Release process
 
+__TODO__
+
 # Issue handling
+
+__TODO__
 
 # Private repositories
 
