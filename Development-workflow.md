@@ -38,10 +38,10 @@ Questions or suggestions can be made at [List of open questions](https://github.
 
 # Coding conventions in QMCPACK
 Some things aren't handled in an automated way by ClangFormat. Here are some things to keep in mind for new code in pull requests:
+- Variable/function/class names should be self-documenting
 - There should be no commented out code
     - Test code should be moved to unit tests so that it stays up-to-date with changes in the code that is being tested.
     - Alternate implementations should have their own code paths and be tested with unit tests.
-- Variable/function/class names should be self-documenting
 
 ## Code formatting
 __(TODO: pick a style)__
@@ -391,7 +391,7 @@ However, when a topic branch from this private repo is to be submitted back to t
 5. [Create a Pull Request](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#create-a-pull-request)
 
 # Open questions
-
+- Rules and guidelines for doxygen comments?
 - Limit PRs to 500 lines?
 - How many code reviews required / upper limit on patch length for single reviews?
 - What are the test coverage requirements for new patches?
