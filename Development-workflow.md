@@ -37,6 +37,8 @@ Developers are expected to be broadly familiar with the Development Workflow, co
 Questions or suggestions can be made at [List of open questions](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#open-questions) or by contacting the developers.
 
 # Coding conventions in QMCPACK
+We are exploring and expect to enforce a consistent coding convention in QMCPACK. See https://github.com/QMCPACK/src-formatting . We will use a Clang-Format rule to define and maintain the convention.
+
 Some things aren't handled in an automated way by ClangFormat. Here are some things to keep in mind for new code in pull requests:
 - Variable/function/class names should be self-documenting
 - There should be no commented out code
