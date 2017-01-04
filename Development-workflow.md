@@ -1,5 +1,5 @@
 Contents:
-
+- [Getting started](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#getting-started)
 - [Coding conventions in QMCPACK](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#coding-conventions-in-qmcpack)
     - [Code formatting](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-formatting)
     - [Code documentation](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-documentation)
@@ -30,6 +30,11 @@ Contents:
     - [Push to public fork](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#push-to-public-fork)
 - [List of open questions](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#open-questions)
 - [References](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#references)
+
+# Getting started
+Developers are expected to be broadly familiar with the Development Workflow, coding conventions, and code review process (etc.) described on this page. For simple instructions on developing and contributing a feature see [Workflow summary](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#workflow-summary).
+
+Questions or suggestions can be made at [List of open questions](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#open-questions) or by contacting the developers.
 
 # Coding conventions in QMCPACK
 Some things aren't handled in an automated way by ClangFormat. Here are some things to keep in mind for new code in pull requests:
