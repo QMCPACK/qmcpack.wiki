@@ -89,7 +89,7 @@ The steps in this section should be a one-time process. The first step in the re
 
 ### Basic git settings
 
-Git attaches a name and email address to each commit in the logs, and this email address is also used to associate commits with the contributing GitHub account. __Be sure that the email address you use here is the one associated with your GitHub account, as this is used to link GitHub users to git commit authors.__ Use the following commands on any machine where you will be using git for QMCPACK development (replacing your name an email as appropriate):
+Git attaches a name and email address to each commit in the logs, and this email address is also used to associate commits with the contributing GitHub account. __Be sure that the email address you use here is one associated with your GitHub account (add emails under account settings), as this is used to link GitHub users to git commit authors.__ Use the following commands on any machine where you will be using git for QMCPACK development (replacing your name an email as appropriate):
 
     $ git config --global user.name "Firstname Lastname"
     $ git config --global user.email "email@domain.com"
