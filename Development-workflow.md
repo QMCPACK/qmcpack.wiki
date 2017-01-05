@@ -242,7 +242,7 @@ See also [GitHub's "How to write the perfect pull request"](https://github.com/b
     - If you include [auto-close syntax](https://help.github.com/articles/closing-issues-via-commit-messages/) in the description, the corresponding GitHub issue in the same repository will be automatically closed when the PR is merged. This syntax doesn't work in the pull request discussion.
     - In the PR description or later discussion, you can @mention users or teams that you want to be aware.
 
-It is also recommended that you request the appropriate reviewer(s) that will have some prior expertise about the changes being added by the pull request. e.g. If you modify the optimizer code, currently Eric Neuscamman should be included in the discussion.
+It is also recommended that you request the appropriate reviewer(s) that will have some prior expertise about the changes being added by the pull request. e.g. If you modify the optimizer code, currently Eric Neuscamman should be included in the discussion. The reviewers for day-to-day reviews are Mark Dewing, Graham Lopez, and Paul Kent. Larger, more complex and more delicate proposed changes will be reviewed by additional reviewers.
 
 [[images/pull_request_config.png]]
 
@@ -300,7 +300,7 @@ To delete the branch from your remote GitHub fork, you push a null branch:
     $ git push origin :<feature_branch>
 
 # Code reviews
-If you are asked to review a pull request, please try to have your comments or approval in by the same time (24hrs) of the next business day. This will help to keep discussion active.
+If you are asked to review a pull request, please try to have your comments or approval in by the same time (24hrs) of the next business day. This will help to keep discussion active. 
 
 Also checkout the [thoughtbot guide to code-reviews](https://github.com/thoughtbot/guides/tree/master/code-review).
 
