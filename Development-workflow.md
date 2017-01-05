@@ -43,7 +43,7 @@ Some things aren't handled in an automated way by ClangFormat. Here are some thi
 - Variable/function/class names should be self-documenting
 - There should be no commented out code
     - Test code should be moved to unit tests so that it stays up-to-date with changes in the code that is being tested.
-    - Alternate implementations should have their own code paths and be tested with unit tests.
+    - Alternate implementations should have their own code paths, e.g. activated via ifdefs, and be tested with unit tests.
 
 ## Code formatting
 __(TODO: pick a style)__
@@ -242,7 +242,7 @@ See also [GitHub's "How to write the perfect pull request"](https://github.com/b
     - If you include [auto-close syntax](https://help.github.com/articles/closing-issues-via-commit-messages/) in the description, the corresponding GitHub issue in the same repository will be automatically closed when the PR is merged. This syntax doesn't work in the pull request discussion.
     - In the PR description or later discussion, you can @mention users or teams that you want to be aware.
 
-It is also recommended that you request the appropriate reviewer(s) that will have some prior expertise about the changes being added by the pull request.
+It is also recommended that you request the appropriate reviewer(s) that will have some prior expertise about the changes being added by the pull request. e.g. If you modify the optimizer code, currently Eric Neuscamman should be included in the discussion.
 
 [[images/pull_request_config.png]]
 
@@ -264,7 +264,7 @@ Once in a while, you will need to sync your branch with 'develop' from the origi
 - GitHub/Travis/Jenkins tells you that your branch could not be automatically merged
 - You need some new change from 'develop' that was made/merged after you started your branch.
 
-Note that you shouldn't make a habit of merging 'develop' into your feature branch every time there is an update - only if you think it is necessary. Hopefully your feature branches don't very long anyway, so this issue is mitigated.
+Note that you shouldn't make a habit of merging 'develop' into your feature branch every time there is an update - only if you think it is necessary. Hopefully your feature branches don't last very long anyway, so this issue is mitigated.
 
 If you do need to update your feature branch for one of the reasons listed above, you simply need to merge 'develop' from upstream (QMCPACK/qmcpack).
 
@@ -378,7 +378,7 @@ This process should only need to happen once per user, since all privately-devel
 Development can now take place in this local repository similarly to the process described for public forks in [Workflow process](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#workflow-process).  
 
 ## Push to public fork
-However, when a topic branch from this private repo is to be submitted back to the public project "qmcpack" repository, it must be pushed to a user's public fork, from which a pull request can be submitted as usual. At this point (after pushing the branch to a public repository), the privately-developed branch is now visible to the public.
+However, when a topic branch from this private repo is to be submitted back to the public project "qmcpack" repository, it must be pushed to a user's public fork, from which a pull request can be submitted as usual. At this point (after pushing the branch to a public repository), the privately-developed branch is now visible to the public. This step is required because github does not allow pull requests to be submitted to public repos from private repos.
 
 1. (Assume private repo "bobs_private_qmcpack" has been created by the process described above)
 2. Clone and do development work
@@ -394,7 +394,7 @@ However, when a topic branch from this private repo is to be submitted back to t
 
 # Open questions
 - Rules and guidelines for doxygen comments?
-- Limit PRs to 500 lines?
+- Limit PRs to 500 lines? (Large feature commits will violate this, but this should be the exception rather than the norm.)
 - How many code reviews required / upper limit on patch length for single reviews?
 - What are the test coverage requirements for new patches?
 - What are the documentation requirements for new patches?
