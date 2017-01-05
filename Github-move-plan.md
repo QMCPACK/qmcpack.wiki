@@ -28,7 +28,7 @@
 * [PK] Set assembla to read only
 * [MD] Rewrite/update author list for gitsvn import
 * [MD] Import svn trunk to github repo "QMCPACK", keep private
-* [MD] Import full svn to github, keep private, label as "backup". (Has tools etc. that should be brought to main as needed).
+* [MD] Import full svn to github, keep private, label as "backup". Lock down as much as possible - "read only". (Has tools etc. that should be brought to main as needed).
 * [MD] Import tickets from assembla with QMCRobot user
 * Setup master and develop branches, set as protected in github. MD, PK, ML as approvers.
 * When move complete, set main QMCPACK repo as public
