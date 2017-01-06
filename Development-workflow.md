@@ -74,7 +74,7 @@ Once your git-QMCPACK development environment is set up, day-to-day development 
 
 ## Workflow summary
 
-1. Fork the project from QMCPACK/qmcpack to create your copy gituser/qmcpack
+1. Setup your environment and fork the project from QMCPACK/qmcpack to create your copy gituser/qmcpack
 2. Clone the code from github_user_id/qmcpack: `git clone <repo_url>`
 3. Create a new branch for your bugfix, feature, or enhancement: `git branch <feature_branch>`
 4. Switch your workspace to a newly created branch: `git checkout <feature_branch>`
