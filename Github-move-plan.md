@@ -52,4 +52,4 @@
 # Soon after move
 * Disable SVN mirror
 * Continuous Integration (CI) via polling. Initially build checks for proposed pull requests on several configs/platforms.
-* Clang-format the source
+* [GL] Clang-format the source
