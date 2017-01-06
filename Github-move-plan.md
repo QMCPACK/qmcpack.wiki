@@ -9,6 +9,7 @@
 * Tickets will be imported at same time as svn freeze
 * qmcdev Assembla set to read only at same time
 * Files will be added to tickets on a per request basis/by interested users
+* Proposed freeze time is 2PM EST on WEDNESDAY 11th January.
 
 # Prior to move
 * [DONE, MD] Create QMCRobot user on github, add to QMCPACK organization
@@ -17,10 +18,10 @@
 * [DONE, MD] Merge AFQMC to trunk after build verification fixed. Keep AFQMC disabled by default since not documented
 * [DONE, PK] Identify current email addresses of as many previous contributors as possible
 * [DONE, PK] Email all contributors – github email needed. Or no connection made on specified date. Mention citation paper in same email. https://app.assembla.com/spaces/ecp-qmcpack/wiki/Known_SVN_committers_for_GitHub_Transition
-* [PK] Add active CMS & ECP contributors to QMCPACK organization, others as external collaborators
-* [PK] Pick freeze date, email contributors
-* [GL] Give/write specific "what to type" for basic "how to develop a feature" from QMCPACK develop on wiki
-* [GL] Give/write specific "what to type" for basic "how to develop a feature" in private from QMCPACK develop on wiki
+* [DONE, PK] Add active CMS & ECP contributors to QMCPACK organization, others as external collaborators
+* [DONE, PK] Pick freeze date, email contributors
+* [DONE, GL] Give/write specific "what to type" for basic "how to develop a feature" from QMCPACK develop on wiki
+* [DONE, GL] Give/write specific "what to type" for basic "how to develop a feature" in private from QMCPACK develop on wiki
 * [DONE, PK] Google groups announcement stating planned move
 
 
