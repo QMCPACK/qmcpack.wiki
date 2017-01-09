@@ -33,7 +33,7 @@
 * [MD] Import full svn to github, keep private, label as "backup". Lock down as much as possible - "read only". (Has tools etc. that should be brought to main as needed).
 * [MD] Import tickets from assembla with QMCRobot user
 * Setup master and develop branches, set as protected in github. MD, PK, ML as approvers.
-* When move complete, set main QMCPACK repo as public
+* [PK] When move complete, set main QMCPACK repo as public
 
 # Immediately after move
 * Test pull request workflow is working as expected
