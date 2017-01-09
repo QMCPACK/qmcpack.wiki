@@ -27,7 +27,7 @@
 
 
 # During move
-* [PK] Set assembla to read only
+* [PK] Set assembla to read only (most easily done via global permissions change for "member" users)
 * [MD] Rewrite/update author list for gitsvn import
 * [MD] Import svn trunk to github repo "QMCPACK", keep private
 * [MD] Import full svn to github, keep private, label as "backup". Lock down as much as possible - "read only". (Has tools etc. that should be brought to main as needed).
