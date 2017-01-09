@@ -50,6 +50,6 @@
 * Google groups announcement
 
 # Soon after move
-* Disable SVN mirror
+* [PK] Disable SVN mirror
 * Continuous Integration (CI) via polling. Initially build checks for proposed pull requests on several configs/platforms.
 * [GL] Clang-format the source
