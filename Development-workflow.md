@@ -55,7 +55,7 @@ This will format 'source.cpp' in-place (over-writing the original) automatically
 
 - place all opening curly brackets on the next line (similar to most of current qmcpack source code)
 - allow short if statements, loops, and case labels on a single line
-- aligns consecutive trailing comments and assigment statements at the assignment operator (vertical blocking format helps with quickly scanning the code)
+- aligns consecutive trailing comments and assignment statements at the assignment operator (vertical blocking format helps with quickly scanning the code)
 
 ## Code documentation
 New code in pull requests should be thoroughly documented using Doxygen. Here is a checklist to consider:
@@ -323,7 +323,7 @@ Here is an outline of the process:
 2. CI and GitHub checks
     - if clean merge or CI failures go unanswered, maintainer asks submitter to fix, and eventually rejects PR.
 3. maintainer does quick sanity checks
-    - patch is rasonably sized (smallest possible complete logical feature)
+    - patch is reasonably sized (smallest possible complete logical feature)
     - code formatting
     - well commented/documented
 4. Submitter addresses comments from maintainer(s)
@@ -400,4 +400,4 @@ However, when a topic branch from this private repo is to be submitted back to t
 - What are the documentation requirements for new patches?
 
 # References
-This page takes content from GitHub help pages, existing QMCPACK documentation, and is heavily inspired by the Simpy development guide.
+This page takes content from GitHub help pages, existing QMCPACK documentation, and is heavily inspired by the Sympy development guide.
