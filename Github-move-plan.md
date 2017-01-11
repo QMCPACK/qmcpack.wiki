@@ -35,7 +35,7 @@
 * [MD] Import tickets from assembla with QMCRobot user
 * Setup master and develop branches, set as protected in github. MD, PK, ML as approvers.
 * [PK] When move complete, set main QMCPACK repo as public
-* [GL] Move development guide wiki pages to main QMCPACK repo wiki
+* [GL] Move development guide wiki pages to main QMCPACK repo wiki. Limit permissions on wiki to Organization members.
 
 # Immediately after move
 * Test pull request workflow is working as expected
