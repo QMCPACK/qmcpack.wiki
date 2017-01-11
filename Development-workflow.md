@@ -174,7 +174,19 @@ To see all of the branches in your local repository with some useful information
 
 ## Code modification and testing
 
-__(TODO: add information about how/why/when to run the different types of QMCPACK tests)__
+The running of the tests is controlled by the `ctest` command in the build directory.
+
+Run the unit tests with `ctest -L unit`.   See the QMCPACK manual for more information about running and writing unit tests.  These take less than a minute, and should be run before code check-ins.   
+
+Run the short system tests with `ctest -R short`.  The pass/fail criteria are statistical, so there may be occasional failures by chance.
+
+There are also longer system tests that accumulate better statistics.  Run them with `ctest -R long`.  These take several hours to run.
+Running 'ctest' with no arguments also runs the long tests, which is probably not what you want most of the time.
+
+
+__(TODO: add additional information about how/why/when to run the different types of QMCPACK tests)__
+
+
 
 ## Commit the changes
 
