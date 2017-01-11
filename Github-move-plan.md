@@ -24,17 +24,18 @@
 * [DONE, GL] Give/write specific "what to type" for basic "how to develop a feature" in private from QMCPACK develop on wiki
 * [DONE, PK] Google groups announcement stating planned move
 * [DONE, PK] Monitor final commits. Verify no breakage just prior to move.
-* [PK] Export issues from assembla, give to MD.
+* [DONE, PK] Export issues from assembla, give to MD.
 
 
 # During move
-* [PK] Set assembla to read only (most easily done via global permissions change for "member" users)
+* [DONE, PK] Set assembla to read only (most easily done via global permissions change for "member" users)
 * [MD] Rewrite/update author list for gitsvn import
 * [MD] Import svn trunk to github repo "QMCPACK", keep private
 * [MD] Import full svn to github, keep private, label as "backup". Lock down as much as possible - "read only". (Has tools etc. that should be brought to main as needed).
 * [MD] Import tickets from assembla with QMCRobot user
 * Setup master and develop branches, set as protected in github. MD, PK, ML as approvers.
 * [PK] When move complete, set main QMCPACK repo as public
+* [GL] Move development guide wiki pages to main QMCPACK repo wiki
 
 # Immediately after move
 * Test pull request workflow is working as expected
