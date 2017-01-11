@@ -32,12 +32,17 @@
 * [MD] Rewrite/update author list for gitsvn import
 * [MD] Import svn trunk to github repo "QMCPACK", keep private
 * [MD] Import full svn to github, keep private, label as "backup". Lock down as much as possible - "read only". (Has tools etc. that should be brought to main as needed).
-* [MD] Import tickets from assembla with QMCRobot user
-* Setup master and develop branches, set as protected in github. MD, PK, ML as approvers.
-* [PK] When move complete, set main QMCPACK repo as public
+* [DONE, MD] Import tickets from assembla with QMCRobot user
+* [DONE, MD apart from GL as approver] Setup master and develop branches, set as protected in github. MD, PK, GL as approvers.
 * [GL] Move development guide wiki pages to main QMCPACK repo wiki. Limit permissions on wiki to Organization members.
+* [PK] When move complete, set main QMCPACK repo as public
+
+Issues:
+* How to set protected branch approvers? GL not settable
+
 
 # Immediately after move
+* Ask everyone to check that their contributions are showing as expected.
 * Test pull request workflow is working as expected
 * Update nightly/weekly scripts in tests/test_automation to use git repo
 * Verify nightly/weeklies are working and reporting to cdash
