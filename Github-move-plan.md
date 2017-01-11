@@ -24,6 +24,7 @@
 * [DONE, GL] Give/write specific "what to type" for basic "how to develop a feature" in private from QMCPACK develop on wiki
 * [DONE, PK] Google groups announcement stating planned move
 * [PK, MD] Monitor final commits. Verify no breakage just prior to move.
+* [PK] Export issues from assembla, give to MD.
 
 
 # During move
