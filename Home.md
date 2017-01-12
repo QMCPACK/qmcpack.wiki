@@ -1,0 +1,1 @@
+See the [[Development Workflow]] for instructions on developing QMCPACK and working with git and GitHub.
