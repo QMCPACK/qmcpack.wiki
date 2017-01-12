@@ -312,7 +312,7 @@ To delete the branch from your remote GitHub fork, you push a null branch (usual
     $ git push origin :<feature_branch>
 
 # Code reviews
-If you are asked to review a pull request, please try to have your comments or approval in by the same time (24hrs) of the next business day. This will help to keep discussion active. 
+If you are asked to review a pull request, please try to have your comments or approval in by the same time (24hrs) of the next business day. This will help to keep discussion active. Once you are done reviewing, please mark the PR as approved. (__TODO__ add screenshot of GitHub gui for how to mark PR as "approved")
 
 Also checkout the [thoughtbot guide to code-reviews](https://github.com/thoughtbot/guides/tree/master/code-review).
 
@@ -341,7 +341,7 @@ Here is an outline of the process:
 4. Submitter addresses comments from maintainer(s)
 5. If required, maintainer tags project developer(s) to review and comment
 6. Submitter addresses comments from developer(s)
-7. Once developers and maintainers give '+1', thumbsup, okay, whatever, maintainer continues with [Merging a pull request](https://help.github.com/articles/merging-a-pull-request/) into `develop`. (__TODO__ add screenshot of GitHub gui for how to mark PR as "approved")
+7. Once developers and maintainers give '+1', thumbsup, okay, whatever, maintainer continues with [Merging a pull request](https://help.github.com/articles/merging-a-pull-request/) into `develop`. 
 
 ### things to be automated
 These could be automated on the server side (more robust but more CI resources), or on the developer/IDE side.
