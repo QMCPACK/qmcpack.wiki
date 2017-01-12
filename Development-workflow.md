@@ -301,7 +301,7 @@ If you do need to update your feature branch for one of the reasons listed above
 
 ## Delete the branch
 
-Once the branch has been merged into the 'develop' branch QMCPACK/qmcpack from the pull request, you may now delete the branch from your local and/or forked GitHub repositories.
+Once the branch has been merged into the 'develop' branch QMCPACK/qmcpack from the pull request, you may now delete the branch from your local and/or forked GitHub repositories. __Usually this will be done automatically as part of the merge.__
 
 To delete a branch in your local repository:
 
