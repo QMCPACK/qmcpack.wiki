@@ -157,7 +157,7 @@ At this point, your git-QMCPACK development environment should be set up and rea
 
 All development in QMCPACK should take place in "topic branches" or "feature branches." These are created from the long-lived `develop` branch, and once completed, they will be merged back into `develop` via a pull request. Branch names should be a brief description of the branch's purpose, and could include an issue or bug number.
 
-First, you want to be sure your local `develop` branch is up to date with QMCPACK/qmcpack's `develop:
+If it has been a while since you cloned the local repository, you may want to be sure your local `develop` branch is up to date with QMCPACK/qmcpack's `develop`:
 
 1. Be sure that you have your local repository configured to see the upstream branches.
 
