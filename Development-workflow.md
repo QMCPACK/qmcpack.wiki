@@ -1,40 +1,40 @@
 Contents:
-- [Getting started](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#getting-started)
-- [Coding conventions in QMCPACK](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#coding-conventions-in-qmcpack)
-    - [Code formatting](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-formatting)
-    - [Code documentation](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-documentation)
-- [Workflow process](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#workflow-process)
-    - [Workflow summary](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#workflow-summary)
-    - [Setup your environment](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#setup-your-environment)
-        - [Basic git settings](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#basic-git-settings)
-        - [Advanced git settings](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#advanced-git-settings)
-        - [Forking QMCPACK on Github](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#forking-qmcpack-on-github)
-        - [Clone your QMCPACK fork](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#clone-your-qmcpack-fork)
-    - [Create a separate branch](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#create-a-separate-branch)
-    - [Code modification and testing](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-modification-and-testing)
-    - [Commit the changes](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#commit-the-changes)
-        - [Commit messages](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#commit-messages)
-        - [Tidying commits](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#tidying-commits)
-    - [Create a pull request](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#create-a-pull-request)
-        - [Pull request title and description](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#pull-request-title-and-description)
-        - [Updating pull requests](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#updating-pull-requests)
-        - [Synchronizing with develop _QMCPACK/qmcpack_](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#synchronizing-with-develop-qmcpackqmcpack)
-    - [Delete the branch](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#delete-the-branch)
-- [Code reviews](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-reviews)
-    - [Code review checklist](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-review-checklist)
-    - [Handling pull requests](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#handling-pull-requests)
-- [Release process](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#release-process)
-- [Issue handling](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#issue-handling)
-- [Private repositories](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#private-repositories)
-    - [Create private repo](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#create-private-repo)
-    - [Push to public fork](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#push-to-public-fork)
-- [List of open questions](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#open-questions)
-- [References](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#references)
+- [Getting started](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#getting-started)
+- [Coding conventions in QMCPACK](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#coding-conventions-in-qmcpack)
+    - [Code formatting](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#code-formatting)
+    - [Code documentation](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#code-documentation)
+- [Workflow process](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#workflow-process)
+    - [Workflow summary](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#workflow-summary)
+    - [Setup your environment](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#setup-your-environment)
+        - [Basic git settings](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#basic-git-settings)
+        - [Advanced git settings](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#advanced-git-settings)
+        - [Forking QMCPACK on Github](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#forking-qmcpack-on-github)
+        - [Clone your QMCPACK fork](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#clone-your-qmcpack-fork)
+    - [Create a separate branch](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#create-a-separate-branch)
+    - [Code modification and testing](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#code-modification-and-testing)
+    - [Commit the changes](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#commit-the-changes)
+        - [Commit messages](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#commit-messages)
+        - [Tidying commits](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#tidying-commits)
+    - [Create a pull request](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#create-a-pull-request)
+        - [Pull request title and description](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#pull-request-title-and-description)
+        - [Updating pull requests](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#updating-pull-requests)
+        - [Synchronizing with develop _QMCPACK/qmcpack_](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#synchronizing-with-develop-qmcpackqmcpack)
+    - [Delete the branch](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#delete-the-branch)
+- [Code reviews](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#code-reviews)
+    - [Code review checklist](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#code-review-checklist)
+    - [Handling pull requests](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#handling-pull-requests)
+- [Release process](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#release-process)
+- [Issue handling](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#issue-handling)
+- [Private repositories](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#private-repositories)
+    - [Create private repo](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#create-private-repo)
+    - [Push to public fork](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#push-to-public-fork)
+- [List of open questions](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#open-questions)
+- [References](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#references)
 
 # Getting started
-Developers are expected to be broadly familiar with the Development Workflow, coding conventions, and code review process (etc.) described on this page. For simple instructions on developing and contributing a feature see [Workflow summary](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#workflow-summary).
+Developers are expected to be broadly familiar with the Development Workflow, coding conventions, and code review process (etc.) described on this page. For simple instructions on developing and contributing a feature see [Workflow summary](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#workflow-summary).
 
-Questions or suggestions can be made at [List of open questions](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#open-questions) or by contacting the developers.
+Questions or suggestions can be made at [List of open questions](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#open-questions) or by contacting the developers.
 
 # Coding conventions in QMCPACK
 We are exploring and expect to enforce a consistent coding convention in QMCPACK. See https://github.com/QMCPACK/src-formatting . We will use a Clang-Format rule to define and maintain the convention.
@@ -78,14 +78,14 @@ Once your git-QMCPACK development environment is set up, day-to-day development 
 2. Clone the code from github_user_id/qmcpack: `git clone <repo_url>`
 3. Create a new branch for your bugfix, feature, or enhancement: `git branch <feature_branch>`
 4. Switch your workspace to a newly created branch: `git checkout <feature_branch>`
-5. Commit your changes: `git commit` (be sure your [environment is correctly configured for committing](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#basic-git-settings))
+5. Commit your changes: `git commit` (be sure your [environment is correctly configured for committing](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#basic-git-settings))
 6. Push the changes in your branch to your copy github_user_id/qmcpack : `git push origin <feature_branch>`. If the default upstream for the branch is not defined, add the `-u` flag to the `git push` command. This flag sets default upstream for the branch.
-7. Submit your change to the QMCPACK/qmcpack by opening a pull request. After submitting the PR, the code is reviewed by the reviewers/maintainers according to the [Code review checklist](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-review-checklist). Once the reviewers and PR author reach an agreement, the author asks a maintainer to merge the changes.
+7. Submit your change to the QMCPACK/qmcpack by opening a pull request. After submitting the PR, the code is reviewed by the reviewers/maintainers according to the [Code review checklist](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#code-review-checklist). Once the reviewers and PR author reach an agreement, the author asks a maintainer to merge the changes.
 8. After the PR is merged, delete the branch: `git push origin :<feature_branch>` and/or `git branch -d <feature_branch>`
 
 ## Setup your environment
 
-The steps in this section should be a one-time process. The first step in the recurrent day-to-day development of QMCPACK using git starts with the [Create a separate branch](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#create-a-separate-branch) step below.
+The steps in this section should be a one-time process. The first step in the recurrent day-to-day development of QMCPACK using git starts with the [Create a separate branch](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#create-a-separate-branch) step below.
 
 ### Basic git settings
 
@@ -223,7 +223,7 @@ __([MGL] squash typos/bugfixes out of intermediate commits)__
 
 ## Create a pull request
 
-After you are confident that your branch passes all tests and follows the [Coding conventions in QMCPACK](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#coding-conventions-in-qmcpack), you are ready to submit a pull request.
+After you are confident that your branch passes all tests and follows the [Coding conventions in QMCPACK](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#coding-conventions-in-qmcpack), you are ready to submit a pull request.
 
 If you followed the steps above, your GitHub qmcpack fork will be automatically set up as "origin" in your local git repository. ("origin" refers by default to the remote repository that the local repository was cloned from using `git clone`)
 
@@ -320,10 +320,10 @@ Also checkout the [thoughtbot guide to code-reviews](https://github.com/thoughtb
 Note that most of these things should be handled by the PR submitter before others review the code in order to make their job easier. 
 
 1. Is the new code adequately covered by appropriate tests, and do all CI tests pass?
-2. Does the code follow the [QMCPACK coding conventions](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#coding-conventions-in-qmcpack)?
+2. Does the code follow the [QMCPACK coding conventions](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#coding-conventions-in-qmcpack)?
 3. Is the PR composed of a reasonable hunk (less than 200 lines)? It should be a _single_ logical feature that is as small as possible without breaking other parts of the application.
 4. Is the code easily understood? Are class/variable/function names descriptive of what they do?
-5. Is the code adequately documented? See [Code documentation](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#code-documentation).
+5. Is the code adequately documented? See [Code documentation](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#code-documentation).
 6. Are invalid function inputs and return codes being checked and handled?
 7. Are any new dependencies being introduced, and can they be avoided?
 8. Is anything being reimplemented or duplicated that the submitter may not be aware of?
@@ -387,7 +387,7 @@ This process should only need to happen once per user, since all privately-devel
 
         $ git clone https://bob@github.com/qmcpack/bobs_private_qmcpack.git
 
-Development can now take place in this local repository similarly to the process described for public forks in [Workflow process](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#workflow-process).  
+Development can now take place in this local repository similarly to the process described for public forks in [Workflow process](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#workflow-process).  
 
 ## Push to public fork
 However, when a topic branch from this private repo is to be submitted back to the public project "qmcpack" repository, it must be pushed to a user's public fork, from which a pull request can be submitted as usual. At this point (after pushing the branch to a public repository), the privately-developed branch is now visible to the public. This step is required because github does not allow pull requests to be submitted to public repos from private repos.
@@ -402,7 +402,7 @@ However, when a topic branch from this private repo is to be submitted back to t
 
         $ git push <remote_name> <feature_branch>
 
-5. [Create a Pull Request](https://github.com/QMCPACK/mgl_private_test/wiki/Development-workflow#create-a-pull-request)
+5. [Create a Pull Request](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#create-a-pull-request)
 
 # Open questions
 - Rules and guidelines for doxygen comments?
