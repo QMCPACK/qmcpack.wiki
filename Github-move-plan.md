@@ -35,7 +35,7 @@
 * [DONE, MD] Import tickets from assembla with QMCRobot user
 * [DONE, MD apart from GL as approver] Setup master and develop branches, set as protected in github. MD, PK, GL as approvers.
 * [DONE, GL] Move development guide wiki pages to main QMCPACK repo wiki. Limit permissions on wiki to Organization members.
-* [PK] Create teams for ECP, CMS, General to control access
+* [DONE, PK] Create teams for ECP, CMS, General to control access
 * [PK] When move complete, set main QMCPACK repo as public
 
 # Immediately after move
