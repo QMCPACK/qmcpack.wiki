@@ -34,7 +34,7 @@
 * [MD] Import full svn to github, keep private, label as "backup". Lock down as much as possible - "read only". (Has tools etc. that should be brought to main as needed).
 * [DONE, MD] Import tickets from assembla with QMCRobot user
 * [DONE, MD apart from GL as approver] Setup master and develop branches, set as protected in github. MD, PK, GL as approvers.
-* [GL] Move development guide wiki pages to main QMCPACK repo wiki. Limit permissions on wiki to Organization members.
+* [DONE, GL] Move development guide wiki pages to main QMCPACK repo wiki. Limit permissions on wiki to Organization members.
 * [PK] Create teams for ECP, CMS, General to control access
 * [PK] When move complete, set main QMCPACK repo as public
 
