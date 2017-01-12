@@ -307,7 +307,7 @@ To delete a branch in your local repository:
 
     $ git branch -d <feature_branch>
 
-To delete the branch from your remote GitHub fork, you push a null branch:
+To delete the branch from your remote GitHub fork, you push a null branch (usually not necessary):
 
     $ git push origin :<feature_branch>
 
