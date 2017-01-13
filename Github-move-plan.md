@@ -29,9 +29,9 @@
 
 # During move
 * [DONE, PK] Set assembla to read only (most easily done via global permissions change for "member" users)
-* [MD] Rewrite/update author list for gitsvn import
-* [MD] Import svn trunk to github repo "QMCPACK", keep private
-* [MD] Import full svn to github, keep private, label as "backup". Lock down as much as possible - "read only". (Has tools etc. that should be brought to main as needed).
+* [DONE, MD] Rewrite/update author list for gitsvn import
+* [DONE, MD] Import svn trunk to github repo "QMCPACK", keep private
+* [DONE, MD] Import full svn to github, keep private, label as "backup". Lock down as much as possible - "read only". (Has tools etc. that should be brought to main as needed).
 * [DONE, MD] Import tickets from assembla with QMCRobot user
 * [DONE, MD apart from GL as approver] Setup master and develop branches, set as protected in github. MD, PK, GL as approvers.
 * [DONE, GL] Move development guide wiki pages to main QMCPACK repo wiki. Limit permissions on wiki to Organization members.
@@ -40,7 +40,7 @@
 
 # Immediately after move
 * Ask everyone to check that their contributions are showing as expected.
-* Test pull request workflow is working as expected
+* [DONE, PK, MD, GL, YL] Test pull request workflow is working as expected
 * Update nightly/weekly scripts in tests/test_automation to use git repo
 * Verify nightly/weeklies are working and reporting to cdash
 * Update CMakeList to not use svn
