@@ -75,7 +75,7 @@ Once your git-QMCPACK development environment is set up, day-to-day development 
 Note that there are various (equally valid) ways to organize your own repositories, clones, remotes, etc. __FIXME__ compares two common variants; see that page to decide which is preferable to you. This page currently assumes the __FIXME__ variant.
 
 ## Workflow summary
-(Using variant __FIXME__ described in __FIXME.)
+(Using variant __FIXME__ described in __FIXME__.)
 
 1. Setup your environment and fork the project on GitHub from QMCPACK/qmcpack to create your copy gituser/qmcpack
 2. Clone the code from github_user_id/qmcpack: `git clone <repo_url>`
