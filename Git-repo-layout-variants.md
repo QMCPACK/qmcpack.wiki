@@ -64,11 +64,14 @@ This variant requires some care, as a lot of the git command defaults and help m
 ## Workflow summary
 
 This variant will require a few one time steps for initial configuration of the local repository.
-1. (One time only) Create the local repository by cloning the main project repository.
+
+1. (One time only) Create your fork some_user_id/qmcpack from QMCPACK/qmcpack using the instructions at [Forking QMCPACK on GitHub](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#forking-qmcpack-on-github).
+
+2. (One time only) Create the local repository by cloning the main project repository.
         
         $ git clone https://github_user_id@github.com/QMCPACK/qmcpack.git
 
-2. (One time only) Configure your local repository to use some_user_id/qmcpack as a remote
+3. (One time only) Configure your local repository to use some_user_id/qmcpack as a remote
         
         $ git remote -v
         origin  https://grahamlopez@github.com/QMCPACK/qmcpack.git (fetch)
