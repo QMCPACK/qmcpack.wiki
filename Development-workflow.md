@@ -72,10 +72,10 @@ This section will first describe how to set up a git environment to use GitHub f
 
 Once your git-QMCPACK development environment is set up, day-to-day development can commence. This is a cyclic process that starts with creating a new branch for a feature, and ends when that feature branch gets merged into the public QMCPACK repository via a pull request.
 
-Note that there are various (equally valid) ways to organize your own repositories, clones, remotes, etc. [This page](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants) compares two common variants; see that page to decide which is preferable to you. This page currently assumes [Variant 1](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants#variant-1---qmcpackqmcpack-as-upstream-github_user_idqmcpack-as-origin).
+Note that there are various (equally valid) ways to organize your own repositories, clones, remotes, etc. [This page](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants) compares two common variants; see that page to decide which is preferable to you. This page currently assumes [variant #1](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants#variant-1---qmcpackqmcpack-as-upstream-github_user_idqmcpack-as-origin).
 
 ## Workflow summary
-(Using variant [Variant 1](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants#variant-1---qmcpackqmcpack-as-upstream-github_user_idqmcpack-as-origin) described in [this page](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants).)
+(Using [variant #1](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants#variant-1---qmcpackqmcpack-as-upstream-github_user_idqmcpack-as-origin) described in [this page](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants).)
 
 1. Setup your environment and fork the project on GitHub from QMCPACK/qmcpack to create your copy gituser/qmcpack
 2. Clone the code from github_user_id/qmcpack: `git clone <repo_url>`
