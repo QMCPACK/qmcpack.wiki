@@ -19,8 +19,11 @@ Note that this variant is the same workflow that is described on the main [Devel
 This variant will require a few one time steps for initial configuration of the local repository. 
 1. (One time only) Create your fork some_user_id/qmcpack from QMCPACK/qmcpack using the instructions at [Forking QMCPACK on GitHub](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#forking-qmcpack-on-github)
 2. (One time only) Create the local repository by cloning your fork.
+        
         $ git clone https://github_user_id@github.com/github_user_id/qmcpack.git
+
 3. (One time only) Configure your local repository to use QMCPACK/qmcpack as 'upstream'
+        
         $ git remote -v
         origin  https://grahamlopez@github.com/grahamlopez/qmcpack.git (fetch)
         origin  https://grahamlopez@github.com/grahamlopez/qmcpack.git (push)
@@ -35,13 +38,18 @@ This variant will require a few one time steps for initial configuration of the 
 
 After the initial configuration is completed, the normal development cycle in this variant will be:
 1. Pull new changes from upstream into your local repository
+
         $ git checkout develop
         $ git pull upstream develop
+
 2. Create a new branch
+
         $ git checkout develop
         $ git checkout -b <feature_branch>
+
 3. Make some code modifications, commits, etc.
 4. Push your local branch to 'origin' (your fork) to share with others or create a pull request
+
         $ git push -u origin <feature_branch>
 
 # Variant 2 - No upstream; QMCPACK/qmcpack as origin
