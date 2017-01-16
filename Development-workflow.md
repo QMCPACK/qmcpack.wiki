@@ -162,7 +162,7 @@ All development in QMCPACK should take place in "topic branches" or "feature bra
 
 If it has been a while since you cloned the local repository, you may want to be sure your local `develop` branch is up to date with QMCPACK/qmcpack's `develop`:
 
-1. Be sure that you have your local repository configured to see the upstream branches.
+1. (One time only) Be sure that you have your local repository configured to see the upstream branches.
 
         $ git remote -v
         origin  https://grahamlopez@github.com/grahamlopez/qmcpack.git (fetch)
@@ -176,24 +176,23 @@ If it has been a while since you cloned the local repository, you may want to be
         upstream    https://grahamlopez@github.com/QMCPACK/qmcpack (fetch)
         upstream    https://grahamlopez@github.com/QMCPACK/qmcpack (push)
 
+2. (One time only) Configure your local 'develop' branch to track upstream.
+
+        $ git branch -vv
+        * develop 81f7038 [origin/develop] Some current commit message from the logs
+
+        $ git branch develop -u upstream/develop
+        Branch develop set up to track remote branch develop from upstream.
+        
+        $ git branch -vv
+        * develop 81f7038 [upstream/develop] Some current commit message from the logs
+
 2. Pull new changes from the upstream repository into your local repository.
 
         $ git checkout develop
-        $ git fetch upstream
-        $ git merge upstream/develop
-
-    or the update can be done in one step
-
-        $ git checkout develop
-        $ git pull upstream develop
+        $ git pull
 
 3. To create a new branch from `develop`:
-
-        $ git checkout develop
-        $ git branch <feature_branch>
-        $ git checkout <feature_branch>
-
-    or abbreviated as
 
         $ git checkout develop
         $ git checkout -b <feature_branch>
