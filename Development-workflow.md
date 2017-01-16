@@ -309,15 +309,12 @@ Note that you shouldn't make a habit of merging 'develop' into your feature bran
 
 If you do need to update your feature branch for one of the reasons listed above, you simply need to merge 'develop' from upstream (QMCPACK/qmcpack).
 
-1. Be sure that you have your local repository configured to see the upstream branches.
+1. Be sure that you have your local repository 'develop' branch configured to pull from the upstream branches.
 
-        $ git remote -v
-        origin	https://grahamlopez@github.com/grahamlopez/qmcpack.git (fetch)
-        origin	https://grahamlopez@github.com/grahamlopez/qmcpack.git (push)
-        upstream	https://grahamlopez@github.com/QMCPACK/qmcpack (fetch)
-        upstream	https://grahamlopez@github.com/QMCPACK/qmcpack (push)
+        $ git branch -vv
+        * develop 81f7038 [upstream/develop] Some current commit message from the logs
 
-    If you don't see the upstream configured, follow step 1 at [Create a separate branch](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#create-a-separate-branch).
+    If you don't see the upstream configured, follow steps 1 and 2 at [Create a separate branch](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#create-a-separate-branch).
 
 2. Pull new changes from the upstream repository into your local repository.
 
