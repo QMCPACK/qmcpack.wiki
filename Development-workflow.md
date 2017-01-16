@@ -8,7 +8,7 @@ Contents:
     - [Setup your environment](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#setup-your-environment)
         - [Basic git settings](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#basic-git-settings)
         - [Advanced git settings](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#advanced-git-settings)
-        - [Forking QMCPACK on Github](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#forking-qmcpack-on-github)
+        - [Forking QMCPACK on GitHub](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#forking-qmcpack-on-github)
         - [Clone your QMCPACK fork](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#clone-your-qmcpack-fork)
     - [Create a separate branch](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#create-a-separate-branch)
     - [Code modification and testing](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#code-modification-and-testing)
@@ -138,7 +138,7 @@ You can see information about the current branch and state of a repository direc
 
 This configuration will cause the left side prompt to show the current branch name, if there are untracked files in the repository, if there are uncommitted changes in the repository, and whether the local branch is behind or ahead of the remote tracking branch.
 
-### Forking QMCPACK on Github
+### Forking QMCPACK on GitHub
 In order to fork the QMCPACK repository, go to https://github.com/QMCPACK/qmcpack and press the "Fork" button in the upper right corner.
 
 [[images/fork_arrow.png]]
