@@ -1,5 +1,7 @@
 This page summarizes two alternate ways of organizing your git development workflow with respect to the main project QMCPACK/qmcpack repository, your own fork on github at github_user_id/qmcpack, and your local working respository.
 
+You might notice that the major difference in these variants is the one time configuration, not the daily development workflow.
+
 First, it will be helpful to define some terminology:
 
 - __origin__ refers to the remote repository that the local repository was cloned from. If you run `git clone https://github.com/QMCPACK/qmcpack.git`, then the QMCPACK/qmcpack GitHub repository will be 'origin'. Likewise, if you run 
