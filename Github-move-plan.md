@@ -36,10 +36,10 @@
 * [DONE, MD apart from GL as approver] Setup master and develop branches, set as protected in github. MD, PK, GL as approvers.
 * [DONE, GL] Move development guide wiki pages to main QMCPACK repo wiki. Limit permissions on wiki to Organization members.
 * [DONE, PK] Create teams for ECP, CMS, General to control access
-* [PK] When move complete, set main QMCPACK repo as public
+* [DONE, PK] When move complete, set main QMCPACK repo as public
 
 # Immediately after move
-* Ask everyone to check that their contributions are showing as expected.
+* [DONE, PK. MD] Check that contributions are showing as expected and assigned to contributors correctly.
 * [DONE, PK, MD, GL, YL] Test pull request workflow is working as expected
 * Update nightly/weekly scripts in tests/test_automation to use git repo
 * Verify nightly/weeklies are working and reporting to cdash
