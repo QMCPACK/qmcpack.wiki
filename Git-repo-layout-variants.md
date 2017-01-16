@@ -40,6 +40,7 @@ This variant will require a few one time steps for initial configuration of the 
         upstream    https://grahamlopez@github.com/QMCPACK/qmcpack (push)
 
 After the initial configuration is completed, the normal development cycle in this variant will be:
+
 1. Pull new changes from upstream into your local repository
 
         $ git checkout develop
