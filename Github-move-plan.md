@@ -44,6 +44,7 @@
 * Update nightly/weekly scripts in tests/test_automation to use git repo
 * Verify nightly/weeklies are working and reporting to cdash
 * Update CMakeList to not use svn
+* Update CMakeList and QMCMain.cpp to report git version info
 * Set initial version numbers in QMCPLUSPLUS_VERSION_MAJOR, _MINOR, _PATCH in CMakeList
 * Reassign tickets to github accounts
 * Update manual to refer to github
@@ -54,6 +55,7 @@
 * Google groups announcement
 
 # Soon after move
+* [PK] Make initial release
 * [PK] Disable SVN mirror
 * Continuous Integration (CI) via polling. Initially build checks for proposed pull requests on several configs/platforms.
 * [GL] Clang-format the source
