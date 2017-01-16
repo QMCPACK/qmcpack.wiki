@@ -39,12 +39,23 @@ This variant will require a few one time steps for initial configuration of the 
         upstream    https://grahamlopez@github.com/QMCPACK/qmcpack (fetch)
         upstream    https://grahamlopez@github.com/QMCPACK/qmcpack (push)
 
+4. (One time only) Configure your local 'develop' branch to track upstream.
+
+        $ git branch -vv
+        * develop 81f7038 [origin/develop] Some current commit message from the logs
+
+        $ git branch develop -u upstream/develop
+        Branch develop set up to track remote branch develop from upstream.
+        
+        $ git branch -vv
+        * develop 81f7038 [upstream/develop] Some current commit message from the logs
+
 After the initial configuration is completed, the normal development cycle in this variant will be:
 
 1. Pull new changes from upstream into your local repository
 
         $ git checkout develop
-        $ git pull upstream develop
+        $ git pull
 
 2. Create a new branch
 
