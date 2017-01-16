@@ -6,7 +6,7 @@ First, it will be helpful to define some terminology:
 `git clone https://github.com/some_user_id/qmcpack.git`, then some_user_id/qmcpack will be 'origin' for that particular local repository. 
 - __remote__ refers to any repository that is not the local working repository. A remote is normally used to pull/push branches in order to share code changes. 'origin' is a special remote that gets configured automatically when the local repository is cloned. Other remotes can be configured using the `git remote` set of commands.
 - A __fork__ in this document refers to the repository that lives on GitHub that was created using the "Fork" button in the GitHub interface. Most commonly, a some_user_id/qmcpack fork will be created from the QMCPACK/qmcpack repository.
-- __upstream__ in this document refers to the GitHub repository that a fork was created from. Most commonly, QMCPACK/qmcpack would be considered 'upstream' for a some_user_id/qmcpack repository that was created using the "Fork" button on the QMCPACK/qmcpack page.
+- __upstream__ normally refers to the main project code base. This also commonly refers to the GitHub repository that a fork was created from. Most commonly, QMCPACK/qmcpack would be considered 'upstream' for a some_user_id/qmcpack repository that was created using the "Fork" button on the QMCPACK/qmcpack page.
 - A local branch is __tracking__ a remote branch when it has been configured to do so, with the consequence of that particular remote branch being used by default when `git pull` and `git push` are typed in the local branch without other arguments.
 
 You can always use `git branch -vv` to see how the local branches have been configured to track various remotes.
@@ -14,6 +14,7 @@ You can always use `git branch -vv` to see how the local branches have been conf
 # Variant 1 - QMCPACK/qmcpack as upstream; github_user_id/qmcpack as origin
 
 Note that this variant is the same workflow that is described on the main [Development Workflow page](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#workflow-process)
+
 ## Workflow summary
 
 This variant will require a few one time steps for initial configuration of the local repository. 
@@ -48,8 +49,45 @@ After the initial configuration is completed, the normal development cycle in th
         $ git checkout -b <feature_branch>
 
 3. Make some code modifications, commits, etc.
-4. Push your local branch to 'origin' (your fork) to share with others or create a pull request
+4. Push your local branch to 'origin' (your fork) to share with others or to create a pull request
 
         $ git push -u origin <feature_branch>
 
 # Variant 2 - No upstream; QMCPACK/qmcpack as origin
+
+## Workflow summary
+
+This variant will require a few one time steps for initial configuration of the local repository.
+1. (One time only) Create the local repository by cloning the main project repository.
+        
+        $ git clone https://github_user_id@github.com/QMCPACK/qmcpack.git
+
+2. (One time only) Configure your local repository to use some_user_id/qmcpack as a remote
+        
+        $ git remote -v
+        origin  https://grahamlopez@github.com/QMCPACK/qmcpack.git (fetch)
+        origin  https://grahamlopez@github.com/QMCPACK/qmcpack.git (push)
+
+        $ git remote add graham https://grahamlopez@github.com/grahamlopez/qmcpack.git
+
+        $ git remote -v
+        origin  https://grahamlopez@github.com/QMCPACK/qmcpack.git (fetch)
+        origin  https://grahamlopez@github.com/QMCPACK/qmcpack.git (push)
+        graham    https://grahamlopez@github.com/grahamlopez/qmcpack (fetch)
+        graham    https://grahamlopez@github.com/grahamlopez/qmcpack (push)
+
+After the initial configuration is completed, the normal development cycle in this variant will be:
+1. Pull new changes from the main project repository (configured as 'origin') into your local repository.
+
+        $ git checkout develop
+        $ git pull 
+
+2. Create a new branch
+
+        $ git checkout develop
+        $ git checkout -b <feature_branch>
+
+3. Make some code modifications, commits, etc.
+4. Push your local branch to your fork to share with others or to create a pull request
+
+        $ git push -u graham <feature_branch>
