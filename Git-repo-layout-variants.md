@@ -71,7 +71,7 @@ After the initial configuration is completed, the normal development cycle in th
 
 # Variant 2 - No upstream; QMCPACK/qmcpack as origin
 
-This variant requires some care, as a lot of the git command defaults and help messages will use 'origin' for various operations. However, QMCPACK/qmcpack should only be modified via pull requests submitted on GitHub, so one must pay attention if QMCPACK/qmcpack is configured as 'origin' to the local repository.
+__This variant requires some care, as a lot of the git command defaults and help messages will use 'origin' for various operations. However, QMCPACK/qmcpack should only be modified via pull requests submitted on GitHub, so one must pay attention if QMCPACK/qmcpack is configured as 'origin' to the local repository.__
 
 ## Workflow summary
 
