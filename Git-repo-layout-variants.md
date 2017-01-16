@@ -55,6 +55,8 @@ After the initial configuration is completed, the normal development cycle in th
 
         $ git push -u origin <feature_branch>
 
+    After this, 'feature_branch' is configured to track 'origin/feature_branch', so that `git push` and `git pull` can be used without other arguments during further development. 
+
 # Variant 2 - No upstream; QMCPACK/qmcpack as origin
 
 This variant requires some care, as a lot of the git command defaults and help messages will use 'origin' for various operations. However, QMCPACK/qmcpack should only be modified via pull requests submitted on GitHub, so one must pay attention if QMCPACK/qmcpack is configured as 'origin' to the local repository.
@@ -95,3 +97,5 @@ After the initial configuration is completed, the normal development cycle in th
 4. Push your local branch to your fork to share with others or to create a pull request
 
         $ git push -u graham <feature_branch>
+
+    After this, 'feature_branch' is configured to track 'grahamlopez/feature_branch', so that `git push` and `git pull` can be used without other arguments during further development.
