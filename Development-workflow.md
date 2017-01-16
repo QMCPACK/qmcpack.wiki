@@ -72,7 +72,7 @@ This section will first describe how to set up a git environment to use GitHub f
 
 Once your git-QMCPACK development environment is set up, day-to-day development can commence. This is a cyclic process that starts with creating a new branch for a feature, and ends when that feature branch gets merged into the public QMCPACK repository via a pull request.
 
-Note that there are various (equally valid) ways to organize your own repositories, clones, remotes, etc. __FIXME__ compares two common variants; see that page to decide which is preferable to you. This page currently assumes the __FIXME__ variant.
+Note that there are various (equally valid) ways to organize your own repositories, clones, remotes, etc. [This page](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants) compares two common variants; see that page to decide which is preferable to you. This page currently assumes [Variant 1](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants#Variant-1).
 
 ## Workflow summary
 (Using variant __FIXME__ described in __FIXME__.)
