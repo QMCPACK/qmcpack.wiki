@@ -18,7 +18,9 @@ Note that this variant is the same workflow that is described on the main [Devel
 ## Workflow summary
 
 This variant will require a few one time steps for initial configuration of the local repository. 
+
 1. (One time only) Create your fork some_user_id/qmcpack from QMCPACK/qmcpack using the instructions at [Forking QMCPACK on GitHub](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#forking-qmcpack-on-github)
+
 2. (One time only) Create the local repository by cloning your fork.
         
         $ git clone https://github_user_id@github.com/github_user_id/qmcpack.git
