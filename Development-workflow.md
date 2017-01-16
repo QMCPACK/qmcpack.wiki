@@ -76,6 +76,7 @@ Note that there are various (equally valid) ways to organize your own repositori
 
 ## Workflow summary
 (Using variant __FIXME__ described in __FIXME.)
+
 1. Setup your environment and fork the project on GitHub from QMCPACK/qmcpack to create your copy gituser/qmcpack
 2. Clone the code from github_user_id/qmcpack: `git clone <repo_url>`
 3. Create a new branch for your bugfix, feature, or enhancement: `git branch <feature_branch>`
