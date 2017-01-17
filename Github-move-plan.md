@@ -50,7 +50,7 @@
 * Update manual to refer to github
 * Update QMCPACK website (remove svn mirror references)
 * [DONE, GL] Make "how to" wiki public+move to QMCPACK repo
-* Email contributors ("we think it is working, ask for help if needed")
+* Email contributors ("we think it is working, ask for help if needed"). Reading the summary is not enough.
 * Update manual section on contributions to refer to wiki pages for howtos, coding standards etc. 
 * Google groups announcement
 
