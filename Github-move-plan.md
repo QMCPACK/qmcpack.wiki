@@ -41,8 +41,8 @@
 # Immediately after move
 * [DONE, PK. MD] Check that contributions are showing as expected and assigned to contributors correctly.
 * [DONE, PK, MD, GL, YL] Test pull request workflow is working as expected
-* Update nightly/weekly scripts in tests/test_automation to use git repo
-* Verify nightly/weeklies are working and reporting to cdash
+* [NR, YL: pending ALCF, Hyperion. PK: oxygen, OLCF DONE] Update nightly/weekly scripts in tests/test_automation to use git repo
+* [DONE, PK] Verify nightly/weeklies are working and reporting to cdash
 * [MD] Update CMakeList to not use svn
 * [MD] Update CMakeList and QMCMain.cpp to report git version info
 * Set initial version numbers in QMCPLUSPLUS_VERSION_MAJOR, _MINOR, _PATCH in CMakeList
