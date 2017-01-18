@@ -254,6 +254,8 @@ __([MGL] squash typos/bugfixes out of intermediate commits)__
 
 After you are confident that your branch passes all tests and follows the [Coding conventions in QMCPACK](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#coding-conventions-in-qmcpack), you are ready to submit a pull request.
 
+Pull requests for branches in the main QMCPACK/qmcpack repository will be rejected. Rather, branches should be pushed to a fork, and the pull request submitted from there. This is for a few reasons: 1) It keeps the main repository cleaner while developers to maintain responsibility for branches that they want (or not) to keep. 2) It is more consistent and easier for maintainers when all developers to use the same workflow process. 3) Minimizing direct interactions (e.g. push/pull) with the main repository adds some safety against mistakes.
+
 If you followed the steps above, your GitHub qmcpack fork will be automatically set up as "origin" in your local git repository. ("origin" refers by default to the remote repository that the local repository was cloned from using `git clone`)
 
 1. Push your branch that has the new feature to your forked qmcpack repository on GitHub. 
