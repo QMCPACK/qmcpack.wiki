@@ -75,6 +75,8 @@ Once your git-QMCPACK development environment is set up, day-to-day development 
 Note that there are various (equally valid) ways to organize your own repositories, clones, remotes, etc. [This page](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants) compares two common variants; see that page to decide which is preferable to you. This page currently assumes [variant #1](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants#variant-1---qmcpackqmcpack-as-upstream-github_user_idqmcpack-as-origin).
 
 ## Workflow summary
+**Note: Just reading this summary won't be enough the first time. Read the whole document!.**
+
 (Using [variant #1](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants#variant-1---qmcpackqmcpack-as-upstream-github_user_idqmcpack-as-origin) described in [this page](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants).)
 
 1. Setup your environment and fork the project on GitHub from QMCPACK/qmcpack to create your copy gituser/qmcpack
