@@ -193,7 +193,7 @@ If it has been a while since you cloned the local repository, you may want to be
         $ git branch -vv
         * develop 81f7038 [upstream/develop] Some current commit message from the logs
 
-    (Some LCF machines have very old git versions as part of the OS that don't support the `git branch -u` option. Titan and Mira have newer git versions built and available as a module. Alternatively, for git versions at or before 1.7.12, the `git branch --set-upstream branch_name your_new_remote/branch_name` is equivalent to the `-u` variant given above.)
+    (If your git version doesn't support `git branch -u`, see the [FAQ/Troubleshooting](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#faqtroubleshooting) at the bottom of the page.)
 
 2. Pull new changes from the upstream repository into your local repository.
 
@@ -465,6 +465,12 @@ However, when a topic branch from this private repo is to be submitted back to t
           ui = auto
 
     and set your `$PAGER` environment variable to "less -R"
+
+3. Titan has a very old version of git installed that doesn't support, e.g., `git branch -u`
+
+    Some LCF machines have very old git versions as part of the OS that don't support the `git branch -u` option. Titan and Mira have newer git versions built and available as a module. It is recommended to always use a more recent version of git to avoid unexpected changed/deprecated behaviors.
+
+    Alternatively, for git versions at or before 1.7.12, the `git branch --set-upstream branch_name your_new_remote/branch_name` is equivalent to the `-u` variant given above.
 
 # References
 This page takes content from GitHub help pages, existing QMCPACK documentation, and is heavily inspired by the Sympy development guide.
