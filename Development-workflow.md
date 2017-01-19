@@ -111,6 +111,9 @@ Using `--global` is optional and places the supplied information into `~/.gitcon
         pager = less -RMFX
         excludesfile = /home/bob/.gitignore
 
+    [credential]
+       helper = cache --timeout=3600
+
     [alias]
         st = status
         ci = commit
@@ -127,19 +130,19 @@ Using `--global` is optional and places the supplied information into `~/.gitcon
 
 ### Advanced git settings
 
-You can see information about the current branch and state of a repository directly in a Bash or Zsh prompt using "git prompt" (https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh).  It only adds the git-related information to the prompt when the current directory is part of a git repository. Instructions for BASH-family shells are included in the script. This is the excerpt from my .zshrc that configures the prompt:
+- You can see information about the current branch and state of a repository directly in a Bash or Zsh prompt using "git prompt" (https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh).  It only adds the git-related information to the prompt when the current directory is part of a git repository. Instructions for BASH-family shells are included in the script. This is the excerpt from my .zshrc that configures the prompt:
 
-    source ~/.git-prompt.sh
-    setopt prompt_subst
+        source ~/.git-prompt.sh
+        setopt prompt_subst
 
-    export GIT_PS1_SHOWDIRTYSTATE=true
-    export GIT_PS1_SHOWUNTRACKEDFILES=true
-    export GIT_PS1_SHOWUPSTREAM="auto"
-    export GIT_PS1_SHOWCOLORHINTS=true
+        export GIT_PS1_SHOWDIRTYSTATE=true
+        export GIT_PS1_SHOWUNTRACKEDFILES=true
+        export GIT_PS1_SHOWUPSTREAM="auto"
+        export GIT_PS1_SHOWCOLORHINTS=true
 
-    PROMPT='$WHITE%m$CYAN:$CYAN%3~$YELLOW$(__git_ps1 "(%s)")$CYAN-| $NOCOLOR'
+        PROMPT='$WHITE%m$CYAN:$CYAN%3~$YELLOW$(__git_ps1 "(%s)")$CYAN-| $NOCOLOR'
 
-This configuration will cause the left side prompt to show the current branch name, if there are untracked files in the repository, if there are uncommitted changes in the repository, and whether the local branch is behind or ahead of the remote tracking branch.
+    This configuration will cause the left side prompt to show the current branch name, if there are untracked files in the repository, if there are uncommitted changes in the repository, and whether the local branch is behind or ahead of the remote tracking branch.
 
 ### Forking QMCPACK on GitHub
 In order to fork the QMCPACK repository, go to https://github.com/QMCPACK/qmcpack and press the "Fork" button in the upper right corner.
@@ -443,7 +446,16 @@ However, when a topic branch from this private repo is to be submitted back to t
 
 # FAQ/Troubleshooting
 
-1. `git diff` and `git log` don't show colored output (e.g. on Titan)
+1. How can I avoid typing my username and password all the time?
+
+    - for usernames, include it in the repository url when cloning, adding a remote, etc. E.g. `git clone https://username@github.com/username/qmcpack.git` and `git remote add upstream https://username@github.com/QMCPACK/qmcpack.git`
+    - for passwords, there are a couple of options:
+        1. Use [SSH keys](https://help.github.com/articles/connecting-to-github-with-ssh/)
+        2. Cache your password for a certain amount of time. Add the following to your `~/.gitconfig`:
+                    [credential]
+                       helper = cache --timeout=3600
+
+2. `git diff` and `git log` don't show colored output (e.g. on Titan)
 
     be sure to have the following in your `~/.gitconfig` file:
   
