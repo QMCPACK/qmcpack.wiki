@@ -29,6 +29,7 @@ Contents:
     - [Create private repo](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#create-private-repo)
     - [Push to public fork](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#push-to-public-fork)
 - [List of open questions](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#open-questions)
+- [FAQ/Troubleshooting](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#faqtroubleshooting)
 - [References](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#references)
 
 # Getting started
@@ -439,6 +440,17 @@ However, when a topic branch from this private repo is to be submitted back to t
 - How many code reviews required / upper limit on patch length for single reviews?
 - What are the test coverage requirements for new patches?
 - What are the documentation requirements for new patches?
+
+# FAQ/Troubleshooting
+
+1. `git diff` and `git log` don't show colored output (e.g. on Titan)
+
+    be sure to have the following in your `~/.gitconfig` file:
+  
+        [color]
+          ui = auto
+
+    and set your `$PAGER` environment variable to "less -R"
 
 # References
 This page takes content from GitHub help pages, existing QMCPACK documentation, and is heavily inspired by the Sympy development guide.
