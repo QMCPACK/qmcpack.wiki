@@ -193,6 +193,8 @@ If it has been a while since you cloned the local repository, you may want to be
         $ git branch -vv
         * develop 81f7038 [upstream/develop] Some current commit message from the logs
 
+    (Some LCF machines have very old git versions as part of the OS that don't support the `git branch -u` option. Titan and Mira have newer git versions built and available as a module. Alternatively, for git versions at or before 1.7.12, the `git branch --set-upstream branch_name your_new_remote/branch_name` is equivalent to the `-u` variant given above.)
+
 2. Pull new changes from the upstream repository into your local repository.
 
         $ git checkout develop
