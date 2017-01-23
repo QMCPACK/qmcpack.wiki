@@ -46,7 +46,7 @@
 * [DONE, MD] Update CMakeList to not use svn
 * [MD] Update CMakeList and QMCMain.cpp to report git version info
 * Set initial version numbers in QMCPLUSPLUS_VERSION_MAJOR, _MINOR, _PATCH in CMakeList
-* Reassign tickets to github accounts
+* [DONE, PK] Reassign tickets to github accounts
 * Update manual to refer to github
 * Update QMCPACK website (remove svn mirror references)
 * [DONE, GL] Make "how to" wiki public+move to QMCPACK repo
@@ -55,6 +55,7 @@
 * Google groups announcement
 
 # Soon after move
+* [PK] Update wiki to discuss goals of development workflow
 * [PK] Make initial release
 * [PK] Disable SVN mirror
 * Continuous Integration (CI) via polling. Initially build checks for proposed pull requests on several configs/platforms.
