@@ -387,14 +387,14 @@ These could be automated on the server side (more robust but more CI resources),
 
 # Release process
 
-1. Create a release candidate branch
+1. Create a release candidate branch from develop.
 2. Update the version numbers in CMakeLists.txt 
-3. Update the CHANGELOG with major changes since last release
-4. Issue a PR to master
+3. Update the CHANGELOG with major changes since last release.
+4. Issue a PR to master.
 5. PR approver verifies that the tests run on at least two distinct architectures, e.g. Intel Xeon, NVIDIA GPU. Rerun the nightlies if source or configuration changes are pushed to the release candidate branch.
-6. Tag the release 
+6. Tag the release with the version number, e.g. 3.0.1 
 7. Create a tarball, verify short tests run on at least one architecture.
-8. Upload tarball to Box site
+8. Upload tarball to Box site used for hosting.
 9. Update http://qmcpack.org/downloads/releases/ and add news item.
 10. Announce on google groups.  
 11. Issue a PR from master to develop to update the development source with the new versions and any patches made on the release candidate.
