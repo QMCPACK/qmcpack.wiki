@@ -393,11 +393,12 @@ These could be automated on the server side (more robust but more CI resources),
 4. Issue a PR to master.
 5. PR approver verifies that the tests run on at least two distinct architectures, e.g. Intel Xeon, NVIDIA GPU. Rerun the nightlies if source or configuration changes are pushed to the release candidate branch.
 6. Tag the release with the version number, e.g. 3.0.1 
-7. Create a tarball, verify short tests run on at least one architecture.
-8. Upload tarball to Box site used for hosting.
-9. Update http://qmcpack.org/downloads/releases/ and add news item.
-10. Announce on google groups.  
-11. Issue a PR from master to develop to update the development source with the new versions and any patches made on the release candidate.
+7. Create a release using the GitHub release tool
+8. [NEEDED?] Create a tarball, verify short tests run on at least one architecture.
+9. Upload tarball to Box site used for hosting.
+10. Update http://qmcpack.org/downloads/releases/ and add news item.
+11. Announce on google groups.  
+12. Issue a PR from master to develop to update the development source with the new versions and any patches made on the release candidate.
 
 # Issue handling
 
