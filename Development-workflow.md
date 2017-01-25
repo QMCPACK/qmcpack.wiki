@@ -393,6 +393,7 @@ These could be automated on the server side (more robust but more CI resources),
 1. Verify CHANGELOG.md is appropriate with contributors, interested parties. Update as needed.
 1. Issue a PR to master.
 1. PR approver verifies that the tests run on at least two distinct architectures, e.g. Intel Xeon, NVIDIA GPU. Rerun the nightlies if source or configuration changes are pushed to the release candidate branch.
+1. Approve the PR
 1. Tag the release with the version number, e.g. 3.0.1 
 1. Create a release using the GitHub release tool
 1. Update http://qmcpack.org/downloads/releases/ , linking to GitHub release tarball, and add news item.
