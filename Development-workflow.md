@@ -388,16 +388,17 @@ These could be automated on the server side (more robust but more CI resources),
 # Release process
 
 1. Create a release candidate branch from develop. Set this branch as protected.
-2. Update the version numbers in CMakeLists.txt 
-3. Update the CHANGELOG with major changes since last release.
-4. Issue a PR to master.
-5. PR approver verifies that the tests run on at least two distinct architectures, e.g. Intel Xeon, NVIDIA GPU. Rerun the nightlies if source or configuration changes are pushed to the release candidate branch.
-6. Tag the release with the version number, e.g. 3.0.1 
-7. Create a release using the GitHub release tool
-8. Update http://qmcpack.org/downloads/releases/ , linking to GitHub release tarball, and add news item.
-9. Issue a PR from master to develop to update the development source with the new versions and any patches made on the release candidate.
-10. Delete the release candidate branch.
-11. Announce on google groups.  
+1. Update the version numbers in CMakeLists.txt 
+1. Update the CHANGELOG.md with major changes since last release.
+1. Verify CHANGELOG.md is appropriate with contributors, interested parties. Update as needed.
+1. Issue a PR to master.
+1. PR approver verifies that the tests run on at least two distinct architectures, e.g. Intel Xeon, NVIDIA GPU. Rerun the nightlies if source or configuration changes are pushed to the release candidate branch.
+1. Tag the release with the version number, e.g. 3.0.1 
+1. Create a release using the GitHub release tool
+1. Update http://qmcpack.org/downloads/releases/ , linking to GitHub release tarball, and add news item.
+1. Issue a PR from master to develop to update the development source with the new versions and any patches made on the release candidate.
+1. Delete the release candidate branch.
+1. Announce on google groups.  
 
 # Issue handling
 
