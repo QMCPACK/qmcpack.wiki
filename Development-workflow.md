@@ -387,7 +387,7 @@ These could be automated on the server side (more robust but more CI resources),
 
 # Release process
 
-1. Create a release candidate branch from develop.
+1. Create a release candidate branch from develop. Set this branch as protected.
 2. Update the version numbers in CMakeLists.txt 
 3. Update the CHANGELOG with major changes since last release.
 4. Issue a PR to master.
@@ -399,6 +399,7 @@ These could be automated on the server side (more robust but more CI resources),
 10. Update http://qmcpack.org/downloads/releases/ and add news item.
 11. Announce on google groups.  
 12. Issue a PR from master to develop to update the development source with the new versions and any patches made on the release candidate.
+13. Delete the release candidate branch.
 
 # Issue handling
 
