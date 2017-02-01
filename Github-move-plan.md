@@ -44,19 +44,18 @@
 * [DONE, NR, YL, PK] Update nightly/weekly scripts in tests/test_automation to use git repo
 * [DONE, PK] Verify nightly/weeklies are working and reporting to cdash
 * [DONE, MD] Update CMakeList to not use svn
-* [MD] Update CMakeList and QMCMain.cpp to report git version info
-* Set initial version numbers in QMCPLUSPLUS_VERSION_MAJOR, _MINOR, _PATCH in CMakeList
+* [DONE, MD] Update CMakeList and QMCMain.cpp to report git version info
+* [DONE, PK] Set initial version numbers in QMCPLUSPLUS_VERSION_MAJOR, _MINOR, _PATCH in CMakeList
 * [DONE, PK] Reassign tickets to github accounts
-* Update manual to refer to github
-* Update QMCPACK website (remove svn mirror references)
+* [DONE, PK] Update manual to refer to github
+* [DONE, PK] Update QMCPACK website (remove svn mirror references)
 * [DONE, GL] Make "how to" wiki public+move to QMCPACK repo
-* Email contributors ("we think it is working, ask for help if needed"). Reading the summary is not enough.
-* Update manual section on contributions to refer to wiki pages for howtos, coding standards etc. 
-* Google groups announcement
+* [DONE, PK] Update manual section on contributions to refer to wiki pages for howtos, coding standards etc. 
+* [DONE, PK] Google groups announcement
 
 # Soon after move
 * [PK] Update wiki to discuss goals of development workflow
-* [PK] Make initial release
+* [DONE, PK] Make initial release
 * [PK] Disable SVN mirror
 * Continuous Integration (CI) via polling. Initially build checks for proposed pull requests on several configs/platforms.
 * [GL] Clang-format the source
