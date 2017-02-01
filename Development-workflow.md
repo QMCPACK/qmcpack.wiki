@@ -184,12 +184,23 @@ If it has been a while since you cloned the local repository, you may want to be
 
 2. (One time only) Configure your local 'develop' branch to track upstream.
 
+        $ git fetch upstream
+        remote: Counting objects: 75, done.
+        remote: Compressing objects: 100% (36/36), done.
+        remote: Total 75 (delta 38), reused 24 (delta 24), pack-reused 15
+        Unpacking objects: 100% (75/75), done.
+        From https://github.com/QMCPACK/qmcpack
+         * [new branch]      develop    -> upstream/develop
+         * [new branch]      master     -> upstream/master
+         * [new tag]         v3.0.0     -> v3.0.0
+        
         $ git branch -vv
         * develop 81f7038 [origin/develop] Some current commit message from the logs
 
         $ git branch develop -u upstream/develop
         Branch develop set up to track remote branch develop from upstream.
-        
+          
+     
         $ git branch -vv
         * develop 81f7038 [upstream/develop] Some current commit message from the logs
 
