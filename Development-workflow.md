@@ -38,6 +38,8 @@ Developers are expected to be broadly familiar with the Development Workflow, co
 Questions or suggestions can be made at [List of open questions](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#open-questions) or by contacting the developers.
 
 # Coding conventions in QMCPACK
+All pull requests must come from a feature branch that is branched from 'develop'.
+
 We are exploring and expect to enforce a consistent coding convention in QMCPACK. See https://github.com/QMCPACK/src-formatting . We will use a Clang-Format rule to define and maintain the convention.
 
 Some things aren't handled in an automated way by ClangFormat. Here are some things to keep in mind for new code in pull requests:
@@ -82,7 +84,7 @@ Note that there are various (equally valid) ways to organize your own repositori
 
 1. Setup your environment and fork the project on GitHub from QMCPACK/qmcpack to create your copy gituser/qmcpack
 2. Clone the code from github_user_id/qmcpack: `git clone <repo_url>`
-3. Create a new branch for your bugfix, feature, or enhancement: `git branch <feature_branch>`
+3. Create a new branch from 'develop' for your bugfix, feature, or enhancement: `git branch <feature_branch>`
 4. Switch your workspace to a newly created branch: `git checkout <feature_branch>`
 5. Commit your changes: `git commit` (be sure your [environment is correctly configured for committing](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#basic-git-settings))
 6. Push the changes in your branch to your copy github_user_id/qmcpack : `git push origin <feature_branch>`. If the default upstream for the branch is not defined, add the `-u` flag to the `git push` command. This flag sets default upstream for the branch.
