@@ -8,9 +8,9 @@ git branch rc_310
 git checkout rc_310
 ```
 2. Update the QMCPACK_VERSION_MAJOR, QMCPACK_VERSION_MINOR, QMCPACK_VERSION_PATCH version numbers in qmcpack/CMakeLists.txt
-3. Update qmcpack/CHANGELOG.MD by replacing the unreleased section with the new version and release date. Update the notes section to recommend the update to all users (if appropriate) and note any major headline items such as backwards incompatibility.
+3. Update qmcpack/CHANGELOG.md by replacing the unreleased section with the new version and release date. Update the notes section to recommend the update to all users (if appropriate) and note any major headline items such as backwards incompatibility.
 ```
-git add qmcpack/CMakeLists.txt qmcpack/CHANGELOG.MD
+git add qmcpack/CMakeLists.txt qmcpack/CHANGELOG.md
 git commit -m "Increase version number, update release notes"
 git push origin rc_310
 ```
@@ -23,7 +23,7 @@ git push origin rc_310
 10. Add notes on the test status to the PR.
 11. Request reviewer / other PR approver approves the merge. At least one review is required to merge to master.
 12. Merge the PR.
-13. Create a new release using the release tool on GitHub. Link to the CHANGELOG in the release notes. The GitHub link can be copied & updated from previous release. 
+13. Create a new release using the release tool on GitHub. Link to the CHANGELOG.md in the release notes. The GitHub link can be copied & updated from previous release. 
 14. Issue a PR back to develop from master to update with the new version number and any other updates made to the rc.
 15. Delete the rc branch.
 16. Announce the release on google groups and QMCPACK.org.
