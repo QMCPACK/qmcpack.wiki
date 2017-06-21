@@ -1,6 +1,6 @@
 This page documents the steps to follow to make a new release of QMCPACK. The examples are given for the 3.1.0 release.
 
-1. Make a fresh clone of the repo and create a release candidate branch labeled rc_Mmp where Mnp are digits following semantic versioning.
+1. Make a fresh clone of the repo and create a release candidate branch labeled rc_Mmp where Mmp are digits following semantic versioning.
 ```
 git clone https://github.com/QMCPACK/qmcpack.git
 cd qmcpack
