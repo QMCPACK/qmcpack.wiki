@@ -499,7 +499,7 @@ However, when a topic branch from this private repo is to be submitted back to t
 
 4. Is there additional material on the web that I can be used for learning git?
 
-   www.lynda.com has a 6-hour online training course that is self-paced on your own schedule. It is very good and goes into a lot of detail. Lynda.com can be accessed via a LinkedIn account. This service is normally available by a monthly paid subscription, but they have a no-cost 30-day free trial that can be used for accessing this course.
+   www.lynda.com has a 6-hour online training course that is self-paced on your own schedule. The name of the course is "Git Essential Training" -- it is very good and goes into a lot of detail. The one topic it does not cover is pull requests, otherwise it explains a lot of the basics including that "philosphy" of git which is very different from svn. Lynda.com can be accessed via a LinkedIn account. This service is normally available by a monthly paid subscription, but they have a no-cost 30-day free trial that can be used for accessing this course.
 
 # References
 This page takes content from GitHub help pages, existing QMCPACK documentation, and is heavily inspired by the Sympy development guide.
