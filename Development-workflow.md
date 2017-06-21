@@ -497,5 +497,9 @@ However, when a topic branch from this private repo is to be submitted back to t
 
     Alternatively, for git versions at or before 1.7.12, the `git branch --set-upstream branch_name your_new_remote/branch_name` is equivalent to the `-u` variant given above.
 
+4. Is there additional material on the web that I can be used for learning git?
+
+   www.lynda.com has a 6-hour online training course that is self-paced on your own schedule. It is very good and goes into a lot of detail. Lynda.com can be accessed via a LinkedIn account. This service is normally available by a monthly paid subscription, but they have a no-cost 30-day free trial that can be used for accessing this course.
+
 # References
 This page takes content from GitHub help pages, existing QMCPACK documentation, and is heavily inspired by the Sympy development guide.
