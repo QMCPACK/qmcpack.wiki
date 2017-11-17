@@ -475,7 +475,6 @@ However, when a topic branch from this private repo is to be submitted back to t
 
 # Open questions
 - Rules and guidelines for doxygen comments?
-- Limit PRs to 500 lines? (Large feature commits will violate this, but this should be the exception rather than the norm.)
 - How many code reviews required / upper limit on patch length for single reviews?
 - What are the test coverage requirements for new patches?
 - What are the documentation requirements for new patches?
