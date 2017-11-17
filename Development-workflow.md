@@ -394,7 +394,7 @@ Here is an outline of the process:
 
 ## Guidelines for Pull Request approvers
 
-In addition to meeting the technical requirements are discussed above, note the following guidelines:
+In addition to meeting the technical requirements discussed above, note the following guidelines:
 
 1. PR approvers should not approve work they have been involved with.
 2. Other than for trivial bug fixes or documentation improvements, PRs should be only be approved by someone from a different site/organization for proper independent oversight.
