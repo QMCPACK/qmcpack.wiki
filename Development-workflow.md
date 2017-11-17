@@ -23,6 +23,7 @@ Contents:
 - [Code reviews](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#code-reviews)
     - [Code review checklist](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#code-review-checklist)
     - [Handling pull requests](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#handling-pull-requests)
+    - [Guidelines for pull request approvers](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#guidelines-for-pull-request-approvers)
 - [Release process](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#release-process)
 - [Issue handling](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#issue-handling)
 - [Private repositories](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#private-repositories)
