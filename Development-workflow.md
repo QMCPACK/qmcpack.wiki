@@ -391,6 +391,14 @@ Here is an outline of the process:
 6. Submitter addresses comments from developer(s)
 7. Once developers and maintainers give '+1', thumbsup, okay, whatever, maintainer continues with [Merging a pull request](https://help.github.com/articles/merging-a-pull-request/) into `develop`. 
 
+## Guidelines for Pull Request approvers
+
+In addition to meeting the technical requirements are discussed above, note the following guidelines:
+
+1. PR approvers should not approve work they have been involved with.
+2. Other than for trivial bug fixes or documentation improvements, PRs should be only be approved by someone from a different site/organization for proper independent oversight.
+3. In the event of ambiguity or uncertainty, the PR approvers should all discuss an appropriate process in advance of any approval.
+
 ### things to be automated
 These could be automated on the server side (more robust but more CI resources), or on the developer/IDE side.
 
