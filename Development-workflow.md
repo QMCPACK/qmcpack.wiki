@@ -399,6 +399,7 @@ In addition to meeting the technical requirements discussed above, note the foll
 1. PR approvers should not approve work they have been involved with.
 2. Other than for trivial bug fixes or documentation improvements, PRs should only be approved by someone from a different site/organization for proper independent oversight.
 3. In the event of ambiguity or uncertainty, the PR approvers should all discuss an appropriate process in advance of any approval.
+4. Currently the status check requires the PR up-to-date as the develop. However, a merge of develop to the PR branch introduces difficulty for review. For this reason, such merges should be reduced to minimum.
 
 ### things to be automated
 These could be automated on the server side (more robust but more CI resources), or on the developer/IDE side.
