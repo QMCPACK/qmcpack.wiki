@@ -1,7 +1,7 @@
 When developing for QMCPACK, various tools can be helpful. This page describes getting certain up-to-date versions of different toolchains installed.
 
 Contents:
-- [Installing GCC- and LLVM-based toolchains](https://github.com/QMCPACK/qmcpack/wiki/Development-Tools#installing-gcc-and-llvm-based-toolchains)
+- [Installing GCC- and LLVM-based toolchains](https://github.com/QMCPACK/qmcpack/wiki/Development-Tools#installing-gcc--and-llvm-based-toolchains)
     - [Centos (tested on 7.3)](https://github.com/QMCPACK/qmcpack/wiki/Development-Tools#centos-tested-on-73)
     - [Ubuntu (tested on 16.04, 17.10, 18.04)](https://github.com/QMCPACK/qmcpack/wiki/Development-Tools#ubuntu-tested-on-1604-1710-1804)
     - [Mac OS X](https://github.com/QMCPACK/qmcpack/wiki/Development-Tools#mac-os-x)
