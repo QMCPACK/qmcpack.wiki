@@ -268,6 +268,6 @@ update-alternatives \
 
 Now the various versions can be selected for use by using `update-alternatives --config gcc` and `update-alternatives --config clang`.
 
-# Mac OS X
+## Mac OS X
 
 (under construction)
