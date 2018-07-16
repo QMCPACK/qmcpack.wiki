@@ -12,3 +12,12 @@ Git is better than this and in general the above trick is to placate those of us
 git log --follow <file>
 git blame -C -M <file>
 ```
+
+## Rebasing after using the trivial merge trick
+The normal interactive or automatic rebase will try to collapse the split that maintains the "copied" file history. To prevent this one must rebase preserving merges '-p'.
+```shell
+git rebase -p develop
+git commit -a -m "something to effect of keep both sides of merge for file history"
+git rebase --continue
+```
+
