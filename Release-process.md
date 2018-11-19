@@ -27,5 +27,4 @@ git push origin rc_310
 14. Issue a PR back to develop from master to update with the new version number and any other updates made to the rc.
 15. Delete the rc branch.
 16. From the new release version, generate a PDF version of the QMCPACK manual and NEXUS user guide with the new version information. "./build_manual.sh v3.5.0". Copy to the webserver. Add this version to the list of previous versions on the QMCPACK.org website. 
-17. Announce the release on google groups and QMCPACK.org.
-
+17. Announce the release on google groups and QMCPACK.org. Update qmcpack.org via https://qmcpack.org/user and by creating a page of type "Release" with title similar to "QMCPACK Release v3.5.0 - 2018-08-02". The page type is required for https://www.qmcpack.org/releases to update automatically.
