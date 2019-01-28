@@ -41,17 +41,14 @@ Questions or suggestions can be made at [List of open questions](https://github.
 # Coding conventions in QMCPACK
 All pull requests must come from a feature branch that is branched from 'develop'.
 
-We are exploring and expect to enforce a consistent coding convention in QMCPACK. See https://github.com/QMCPACK/src-formatting . We will use a Clang-Format rule to define and maintain the convention.
-
-Some things aren't handled in an automated way by ClangFormat. Here are some things to keep in mind for new code in pull requests:
-- Variable/function/class names should be self-documenting
+We expect to enforce a consistent coding convention in QMCPACK. See the [coding standards manual section] (https://github.com/QMCPACK/qmcpack/blob/develop/manual/coding_standards.tex)  The Clang-Format rule to define and maintain the convention can be found at [src/.clang_format](https://github.com/QMCPACK/qmcpack/blob/develop/src/.clang-format). But there are convention beyond formatting, here are some things to keep in mind for new C++ code in pull requests:
+- Variable/function/class names should be self-documenting and follow the variable_name/functionName/ClassName conventions.
 - There should be no commented out code
     - Test code should be moved to unit tests so that it stays up-to-date with changes in the code that is being tested.
-    - Alternate implementations should have their own code paths, e.g. activated via ifdefs, and be tested with unit tests.
+    - Alternate implementations should have their own code paths, e.g. activated via ifdefs or conditional build options in CmakeLists.txt. They should not be scattered through files also used by other implementations. They should be tested with unit tests.
 
 ## Code formatting
-__(TODO: pick a style)__
-New code submitted in pull requests should be neat and have a uniform formatting. To help with this, one can use the [ClangFormat](http://clang.llvm.org/docs/ClangFormat.html) tool that comes with the LLVM Clang compiler. It can be used as a command-line file processor, or it can integrate with most editors.
+New code submitted in pull requests should be neat and have a uniform formatting conforming to QMCPACK's .clang_format file. To help with this, one can use the [ClangFormat](http://clang.llvm.org/docs/ClangFormat.html) tool that comes with the LLVM Clang compiler. It can be used as a command-line file processor, or it can integrate with most editors.
 
         $ clang-format -i <source.cpp>
 
