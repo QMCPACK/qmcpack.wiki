@@ -181,13 +181,21 @@ autocmd BufWritePre *.h,*.cc,*.cpp call Formatonsave()
 
 # configure Emacs for use with clang-format
 
-**(Under Construction)**
+Two basic routes are available here: 
 
-This file, and the instructions at the top of it are a good place to start:
-https://github.com/llvm-mirror/clang/blob/master/tools/clang-format/clang-format.el
+* One is the install the clang-format.el using your favored package manager for emacs {MELPA, el-get}
 
-add this to your `.emacs`
-```
-(load "<path-to-clang>/tools/clang-format/clang-format.el")
+* The other is to just pull the clang-format.el from the clang-format source.
+It is here in the canonical llvm github mirror:
+https://github.com/llvm/llvm-project/blob/master/clang/tools/clang-format/clang-format.el
+In your cloned llvm repo it will be at the same relative location.
+
+Then add this to your `.emacs`
+```elisp
+(load "<path-to-clang>/tools/clang-format/clang-format.el") ;;not needed with el-get
 (global-set-key [C-M-tab] 'clang-format-region)
 ```
+
+This [c-style definition](c_style_qmcpack) closely approximates our clang-format spec for real time formatting.
+
+This [spacemacs clang-format integration](https://eklitzke.org/smarter-emacs-clang-format) looks like a promising approach to get the auto-format on save functionality that the vim integration has. We are in search of a similar code snippet for gnu-emacs.
