@@ -21,7 +21,7 @@ PSTimerNames = {{PS_newpos, "ParticleSet::computeNewPosDTandSK"},
                 {PS_update, "ParticleSet::update"}};
 setup_timers(myTimers, PSTimerNames, timer_level_fine);
 
-# if you have just one timer
+# if you have just one timer to be registered in the manager.
 myTimers[PS_update] = TimerManager.createTimer("ParticleSet::update", timer_level_fine);
 ```
 
