@@ -8,23 +8,21 @@ enum PSTimers
   PS_update
 };
 
-static const TimerNameList_t<PSTimers> PSTimerNames;
-
 TimerList_t myTimers;
-```
-
-Define timer names in the cpp file.
-```C++
-const TimerNameList_t<ParticleSet::PSTimers>
-ParticleSet::PSTimerNames = {{PS_newpos, "ParticleSet::computeNewPosDistTablesAndSK"},
-                            {PS_donePbyP, "ParticleSet::donePbyP"},
-                            {PS_setActive, "ParticleSet::setActive"},
-                            {PS_update, "ParticleSet::update"}};
 ```
 
 Initialize timers in the constructor.
 ```C++
+# if you have many timers;
+const TimerNameList_t<PSTimers>
+PSTimerNames = {{PS_newpos, "ParticleSet::computeNewPosDTandSK"},
+                {PS_donePbyP, "ParticleSet::donePbyP"},
+                {PS_setActive, "ParticleSet::setActive"},
+                {PS_update, "ParticleSet::update"}};
 setup_timers(myTimers, PSTimerNames, timer_level_fine);
+
+# if you have just one timer
+myTimers[PS_update] = TimerManager.createTimer("ParticleSet::update", timer_level_fine);
 ```
 
 Two ways of using timers. Using ScopedTimer is recommended.
