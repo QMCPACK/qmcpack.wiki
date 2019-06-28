@@ -9,6 +9,8 @@ enum PSTimers
 };
 
 static const TimerNameList_t<PSTimers> PSTimerNames;
+
+TimerList_t myTimers;
 ```
 
 Define timer names in the cpp file.
