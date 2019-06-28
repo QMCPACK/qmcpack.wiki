@@ -25,7 +25,7 @@ setup_timers(myTimers, PSTimerNames, timer_level_fine);
 myTimers[PS_update] = TimerManager.createTimer("ParticleSet::update", timer_level_fine);
 ```
 
-Two ways of using timers. Using ScopedTimer is recommended.
+Two ways of using timers. Using ScopedTimer is required when possible.
 ```C++
 // RAII pattern
 {
