@@ -22,6 +22,7 @@ git push origin rc_310
 9. Push any needed fixes to the rc and repeat the tests.
 10. Add notes on the test status to the PR.
 11. Request reviewer / other PR approver approves the merge. At least one review is required to merge to master.
+   **Reviewer needs to check the updated verison number and CHANGELOG.**
 12. Merge the PR.
 13. Create a new release using the release tool on GitHub. Link to the CHANGELOG.md in the release notes. The GitHub link can be copied & updated from previous release. 
 14. Issue a PR back to develop from master to update with the new version number and any other updates made to the rc.
