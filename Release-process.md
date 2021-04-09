@@ -18,16 +18,18 @@ git push origin rc_310
 4. On GitHub, make a pull request into the master branch from the rc.
 5. Ensure CI tests run and pass.
 6. Make an independent download of the proposed merged PR.
-7. Verify code configures and builds on at least one system.
-8. Run non-long tests, confirm version reports correctly. e.g. ctest -VV -E long
+7. Verify code configures and builds on at least one system. Be sure to do this on a clean, freshly cloned repo.
+8. Run non-long tests, confirm version reports correctly. e.g. ctest -VV -E long. Confirm the results are appropriately similar to the last nightly and weekly test results.
 9. Push any needed fixes to the rc and repeat the tests.
 10. Add notes on the test status to the PR.
 11. Request reviewer / other PR approver approves the merge. At least one review is required to merge to master.
-   **Reviewer needs to check the updated verison number and CHANGELOG.**
+   **Reviewer needs to check the updated version number and CHANGELOG.**
 12. Merge the PR.
 13. Create a new release using the release tool on GitHub. Link to the CHANGELOG.md in the release notes. The GitHub link can be copied & updated from previous release. 
 14. Issue a PR back to develop from master to update with the new version number and any other updates made to the rc.
-15. Delete the rc branch.
-16. From the new release version, generate a PDF version of the QMCPACK manual and NEXUS user guide with the new version information. "./build_manual.sh v3.5.0". Copy to the webserver. Add this version to the list of previous versions on the QMCPACK.org website. 
-17. Announce the release on google groups and QMCPACK.org. Update qmcpack.org via https://qmcpack.org/user and by creating a page of type "Release" with title similar to "QMCPACK Release v3.5.0 - 2018-08-02". The page type is required for https://www.qmcpack.org/releases to update automatically.
-18. Update the QMCPACK_VERSION_PATCH version to 9 in CMakeLists.txt in the develop branch to indicate it is the development version.
+15. Once the PR is merged to develop, update the QMCPACK_VERSION_PATCH version to 9 in CMakeLists.txt in the develop branch to indicate it is the development version.
+16. Delete the rc branch.
+17. Verify readthedocs is seeing the new release and update readthedocs configuration if needed.
+18. Update qmcpack.org via https://qmcpack.org/user and by creating a page of type "Release" with title similar to "QMCPACK Release v3.5.0 - 2018-08-02". The page type is required for https://www.qmcpack.org/releases to update automatically. Also check the documentation pages.
+19. Announce the release on google groups and QMCPACK.org. 
+
