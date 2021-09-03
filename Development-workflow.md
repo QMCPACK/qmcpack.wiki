@@ -39,9 +39,9 @@ Developers are expected to be broadly familiar with the Development Workflow, co
 Questions or suggestions can be made at [List of open questions](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#open-questions) or by contacting the developers.
 
 # Coding conventions in QMCPACK
-All pull requests must come from a feature branch that is branched from 'develop'.
 
-We expect to enforce a consistent coding convention in QMCPACK. See the [coding standards manual section] (https://github.com/QMCPACK/qmcpack/blob/develop/manual/coding_standards.tex)  The Clang-Format rule to define and maintain the convention can be found at [src/.clang_format](https://github.com/QMCPACK/qmcpack/blob/develop/src/.clang-format). But there are convention beyond formatting, here are some things to keep in mind for new C++ code in pull requests:
+We expect to enforce a consistent coding convention in QMCPACK. See the [coding standards manual section] (https://github.com/QMCPACK/qmcpack/blob/develop/manual/coding_standards.tex)  The Clang-Format rule to define and maintain the convention can be found at [src/.clang_format](https://github.com/QMCPACK/qmcpack/blob/develop/src/.clang-format). But there are conventions beyond formatting, here are some things to keep in mind for new C++ code in pull requests:
+
 - Variable/function/class names should be self-documenting and follow the variable_name/functionName/ClassName conventions.
 - There should be no commented out code
     - Test code should be moved to unit tests so that it stays up-to-date with changes in the code that is being tested.
@@ -52,11 +52,7 @@ New code submitted in pull requests should be neat and have a uniform formatting
 
         $ clang-format -i <source.cpp>
 
-This will format 'source.cpp' in-place (over-writing the original) automatically using the `.clang-format` configuration file included with the QMCPACK source code. This custom style is based from the default LLVM style (http://llvm.org/docs/CodingStandards.html), with the following minor changes:
-
-- place all opening curly brackets on the next line (similar to most of current qmcpack source code)
-- allow short if statements, loops, and case labels on a single line
-- aligns consecutive trailing comments and assignment statements at the assignment operator (vertical blocking format helps with quickly scanning the code)
+This will format 'source.cpp' in-place (over-writing the original) automatically using the `.clang-format` configuration file included with the QMCPACK source code. Read the detailed [QMCPACK coding standards here](https://qmcpack.readthedocs.io/en/develop/developing.html#qmcpack-coding-standards)
 
 ## Code documentation
 New code in pull requests should be thoroughly documented using Doxygen. Here is a checklist to consider:
@@ -65,13 +61,15 @@ New code in pull requests should be thoroughly documented using Doxygen. Here is
 - Is any unusual behavior or edge-case handling described?
 - Is the use and function of third-party libraries documented?
 - Are data structures and units of measurement explained?
-- Is there any incomplete code? If so, should it be removed or flagged with a suitable marker like ‘TODO’?
+- Is there any incomplete code? If so, should it be removed or flagged with a suitable marker like ‘\TODO’?
 
 # Workflow process
 
 This section will first describe how to set up a git environment to use GitHub for QMCPACK development, and then how to use that environment to develop new features and contribute them back to the QMCPACK project.
 
 Once your git-QMCPACK development environment is set up, day-to-day development can commence. This is a cyclic process that starts with creating a new branch for a feature, and ends when that feature branch gets merged into the public QMCPACK repository via a pull request.
+
+All pull requests must come from a feature branch that is branched from 'develop'.
 
 Note that there are various (equally valid) ways to organize your own repositories, clones, remotes, etc. [This page](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants) compares two common variants; see that page to decide which is preferable to you. This page currently assumes [variant #1](https://github.com/QMCPACK/qmcpack/wiki/Git-repo-layout-variants#variant-1---qmcpackqmcpack-as-upstream-github_user_idqmcpack-as-origin).
 
@@ -366,7 +364,7 @@ Also checkout the [thoughtbot guide to code-reviews](https://github.com/thoughtb
 Note that most of these things should be handled by the PR submitter before others review the code in order to make their job easier. 
 
 1. Is the new code adequately covered by appropriate tests, and do all CI tests pass?
-2. Does the code follow the [QMCPACK coding conventions](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#coding-conventions-in-qmcpack)?
+2. Does the code follow the [QMCPACK coding conventions](https://qmcpack.readthedocs.io/en/develop/developing.html)?
 3. Is the PR composed of a reasonable hunk (less than 200 lines)? It should be a _single_ logical feature that is as small as possible without breaking other parts of the application.
 4. Is the code easily understood? Are class/variable/function names descriptive of what they do?
 5. Is the code adequately documented? See [Code documentation](https://github.com/QMCPACK/qmcpack/wiki/Development-workflow#code-documentation).
