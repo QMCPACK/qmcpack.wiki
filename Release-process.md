@@ -1,19 +1,19 @@
-This page documents the steps to follow to make a new release of QMCPACK. The examples are given for the 3.1.0 release.
+This page documents the steps to follow to make a new release of QMCPACK. The examples are given for the 3.12.0 release.
 
 1. Make a fresh clone of the repo and create a release candidate branch labeled rc_Mmp where Mmp are digits following semantic versioning.
 ```
 git clone https://github.com/QMCPACK/qmcpack.git
 cd qmcpack
-git branch rc_310
-git checkout rc_310
+git branch rc_3120
+git checkout rc_3120
 ```
 2. Update the QMCPACK_VERSION_MAJOR, QMCPACK_VERSION_MINOR, QMCPACK_VERSION_PATCH version numbers in qmcpack/CMakeLists.txt
-3. Update qmcpack/CHANGELOG.md by replacing the unreleased section with the new version and release date. Update the notes section to recommend the update to all users (if appropriate) and note any major headline items such as backwards incompatibility. Use `github_changelog_generator -u QMCPACK -p qmcpack -o AUTOCHANGELOG.md -t YOUR_GITHUB_TOKEN` to automatically generate a starting point. It will need substantial editing.
+3. Update qmcpack/CHANGELOG.md by replacing the unreleased section with the new version and release date. Update the notes section to recommend the update to all users (if appropriate) and note any major headline items such as backwards incompatibility. Use `github_changelog_generator -u QMCPACK -p qmcpack -o AUTOCHANGELOG.md -t YOUR_GITHUB_TOKEN --since-tag v3.11.0` to automatically generate a starting point. It will need substantial editing.
 
 ```
 git add qmcpack/CMakeLists.txt qmcpack/CHANGELOG.md
 git commit -m "Increase version number, update release notes"
-git push origin rc_310
+git push origin rc_3120
 ```
 4. On GitHub, make a pull request into the master branch from the rc.
 5. Ensure CI tests run and pass.
