@@ -1,7 +1,23 @@
 ## Maintain the history to best effort
-When a file is copied in the same directory this [git mv trick](https://stackoverflow.com/a/44036771) keeps git blame simple, i.e. no extra switches are required. 
+When a file is copied in the same directory this [git mv trick](https://stackoverflow.com/a/44036771)
 
-When using this trick only the "original" file gets the full log without a switch.
+```shell
+git mv foo bar
+git commit
+
+SAVED=`git rev-parse HEAD`
+git reset --hard HEAD^
+git mv foo copy
+git commit
+
+git merge $SAVED     # This will generate conflicts
+git commit -a        # Trivially resolved like this
+
+git mv copy foo
+git commit
+```
+
+keeps git blame simple, i.e. no extra switches are required. 
 
 However if a file is moved to a different directory generally you will need to use some extra git magic to regain your log and file history.
 
